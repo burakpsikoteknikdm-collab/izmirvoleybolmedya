@@ -1,5 +1,5 @@
 ---
-title: "Vodafone Sultanlar Ligi’nde 11. Hafta Sona Erdi! Göztepe Yuppo Haftayı Mağlubiyetle Kapattı Vodafone Sultanlar Ligi’nde 11. hafta heyecanı bugün oynanan karşılaşmalarla sona erdi. Haftanın maçlarında"
+title: "Vodafone Sultanlar Ligi’nde 11. Hafta Sona Erdi! Göztepe Yuppo Haftayı Mağlubiyetle Kapattı"
 date: 2026-11-29T21:51:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-vodafone-sultanlar-ligi-nde-11-hafta-sona-erdi-goztepe-yuppo-haftayi-m-cd336c.jpg
 lig: sultanlar-ligi
