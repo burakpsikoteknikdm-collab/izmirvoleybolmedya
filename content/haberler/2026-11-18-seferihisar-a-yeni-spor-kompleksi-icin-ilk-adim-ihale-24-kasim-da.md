@@ -3,7 +3,6 @@ title: "SEFERİHİSAR'A YENİ SPOR KOMPLEKSİ İÇİN İLK ADIM! İHALE 24 KASIM
 date: 2026-11-18T10:36:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-seferihisar-a-yeni-spor-kompleksi-icin-ilk-adim-ihale-24-kasim-da-1f4b7a.jpg
 bolum: spor
-sabit: true
 ---
 SEFERİHİSAR'A YENİ SPOR KOMPLEKSİ İÇİN İLK ADIM! İHALE 24 KASIM'DA
 
