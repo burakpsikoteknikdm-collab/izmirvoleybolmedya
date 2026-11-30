@@ -3,7 +3,6 @@ title: "📺 CANLI YAYIN KANALIMIZDA"
 date: 2026-11-17T09:45:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-17-canli-yayin-kanalimizda-ab4425.jpg
 bolum: altyapi
-sabit: true
 ---
 📺 CANLI YAYIN KANALIMIZDA!
 
