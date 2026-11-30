@@ -5,7 +5,6 @@ image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorsell
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-17-turk-voleyboluna-fair-play-odullerinde-uc-anlamli-odul-46de81.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-17-turk-voleyboluna-fair-play-odullerinde-uc-anlamli-odul-cef364.jpg
-sabit: true
 ---
 TÜRK VOLEYBOLUNA FAİR PLAY ÖDÜLLERİNDE ÜÇ ANLAMLI ÖDÜL!
 
