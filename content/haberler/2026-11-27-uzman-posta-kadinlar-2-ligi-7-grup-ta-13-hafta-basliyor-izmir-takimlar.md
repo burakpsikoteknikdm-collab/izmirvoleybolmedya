@@ -4,7 +4,6 @@ date: 2026-11-27T13:02:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-27-uzman-posta-kadinlar-2-ligi-7-grup-ta-13-fbabab.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Kadınlar 2. Ligi 7. Grup'ta 13. Hafta Başlıyor! İzmir Takımlarının Maç Programı
 
