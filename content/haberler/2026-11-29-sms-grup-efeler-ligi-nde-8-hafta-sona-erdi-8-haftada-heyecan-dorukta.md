@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-sms-grup-efeler-ligi-nde-8-hafta-sona-erdi-8-28b912.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-sms-grup-efeler-ligi-nde-8-hafta-sona-erdi-8-b6a1bf.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-sms-grup-efeler-ligi-nde-8-hafta-sona-erdi-8-b292d4.jpg
-sabit: true
 ---
 SMS Grup Efeler Ligi’nde 8. Hafta Sona Erdi! 
 
