@@ -4,7 +4,6 @@ date: 2026-11-20T12:30:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-20-sms-grup-efeler-ligi-nde-7-18d9d7.jpg
 lig: efeler-ligi
 bolum: takimlar
-sabit: true
 ---
 SMS GRUP EFELER LİGİ'NDE 7. HAFTA HEYECANI! 
 
