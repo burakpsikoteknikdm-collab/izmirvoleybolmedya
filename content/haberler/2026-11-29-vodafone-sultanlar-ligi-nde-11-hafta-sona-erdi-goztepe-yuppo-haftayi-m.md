@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-vodafone-sultanlar-ligi-nde-11-hafta-sona-erdi-goztepe-yuppo-haftayi-m-77e42e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-vodafone-sultanlar-ligi-nde-11-hafta-sona-erdi-goztepe-yuppo-haftayi-m-bad1cc.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-vodafone-sultanlar-ligi-nde-11-hafta-sona-erdi-goztepe-yuppo-haftayi-m-07a70a.jpg
-sabit: true
 ---
 Vodafone Sultanlar Ligi’nde 11. Hafta Sona Erdi! Göztepe Yuppo Haftayı Mağlubiyetle Kapattı
 
