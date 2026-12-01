@@ -6,7 +6,6 @@ lig: kadinlar-1-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-25-karsiyaka-voleybol-subesi-nden-izmir-buyuksehir-belediyesi-ne-ziyaret-d30eff.jpg
-sabit: true
 ---
 KARŞIYAKA VOLEYBOL ŞUBESİ’NDEN İZMİR BÜYÜKŞEHİR BELEDİYESİ’NE ZİYARET
 
