@@ -4,7 +4,6 @@ date: 2026-11-27T14:11:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-27-kadinlar-1-lig-20261023-200903-0000-f30ed9.jpg
 lig: erkekler-1-ligi
 bolum: takimlar
-sabit: true
 ---
 Arabica Coffee House Erkekler 1. Ligi’nde 10. Hafta Heyecanı: Lider Arkas Spor Sahaya Çıkıyor
 
