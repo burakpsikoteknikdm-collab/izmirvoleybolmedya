@@ -4,7 +4,6 @@ date: 2026-11-24T09:36:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-6-turk-temsilcimiz-avrupa-kupalarinda-sahaya-cikiyor-iste-24-25-kasim-1b2b7b.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 6 Türk Temsilcimiz Avrupa Kupalarında Sahaya Çıkıyor! İşte 24-25 Kasım
 
