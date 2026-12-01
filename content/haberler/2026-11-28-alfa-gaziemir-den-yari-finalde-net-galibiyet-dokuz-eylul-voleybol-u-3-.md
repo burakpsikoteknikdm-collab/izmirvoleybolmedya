@@ -3,7 +3,6 @@ title: "Alfa Gaziemir’den Yarı Finalde Net Galibiyet! Dokuz Eylül Voleybol�
 date: 2026-11-28T14:01:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-28-alfa-gaziemir-den-yari-finalde-net-galibiyet-dokuz-eylul-voleybol-u-3--eed1da.jpg
 bolum: altyapi
-sabit: true
 ---
 Alfa Gaziemir’den Yarı Finalde Net Galibiyet! Dokuz Eylül Voleybol’u 3-0 Mağlup Etti
 
