@@ -1,6 +1,7 @@
 ---
 title: "Rota Koleji 9’da 9 ile Yoluna Devam Ediyor!   Berkant Çakır, Naz Kaynak ve Ezel Tanrıverdi İzmir Voleybol Medya’ya Konuştu"
 date: 2026-12-01T12:45:00.000+03:00
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-rota-koleji-9-da-9-ile-yoluna-devam-ediyor-berkant-cakir-naz-kaynak-ve-2fd328.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
 sabit: true
