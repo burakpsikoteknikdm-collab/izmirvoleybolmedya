@@ -4,7 +4,6 @@ date: 2026-11-25T12:46:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-25-filenin-sultanlari-nin-2027-vnl-etaplari-gruplari-ve-rakipleri-belli-o-1ecab4.jpg
 lig: sultanlar-ligi
 bolum: milli
-sabit: true
 ---
 FİLENİN SULTANLARI’NIN 2027 VNL ETAPLARI, GRUPLARI VE RAKİPLERİ BELLİ OLDU!
 
