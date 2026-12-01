@@ -3,7 +3,6 @@ title: "İzmir Yıldız Kızlar Süper Lig Yarı Finalinde Büyük Derbi:   Kar�
 date: 2026-11-29T23:32:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-izmir-yildiz-kizlar-super-lig-yari-finalinde-buyuk-derbi-karsiyaka-goz-e9fc95.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Yıldız Kızlar Süper Lig Yarı Finalinde Büyük Derbi: 
 
