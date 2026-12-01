@@ -3,7 +3,6 @@ title: "TVF’den Altyapı Kız Voleybol Milli Takımları Sporcu Taramaları Du
 date: 2026-11-30T22:55:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-30-tvf-den-altyapi-kiz-voleybol-milli-takimlari-sporcu-taramalari-duyurus-1d1629.jpg
 bolum: milli
-sabit: true
 ---
 TVF’den Altyapı Kız Voleybol Milli Takımları Sporcu Taramaları Duyurusu: 6 İlde Seçmeler Yapılacak
 
