@@ -6,7 +6,6 @@ bolum: altyapi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-22-kucuk-kizlar-super-lig-yari-finalinde-nefes-kesen-mac-beta-goztepe-b-y-9f4766.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-22-kucuk-kizlar-super-lig-yari-finalinde-nefes-kesen-mac-beta-goztepe-b-y-e0bfe7.jpg
-sabit: true
 ---
 KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE NEFES KESEN MAÇ! BETA, GÖZTEPE B'Yİ 3-2 MAĞLUP ETTİ
 
