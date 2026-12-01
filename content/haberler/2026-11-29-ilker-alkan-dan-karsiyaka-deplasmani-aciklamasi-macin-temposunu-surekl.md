@@ -3,7 +3,6 @@ title: "İlker Alkan’dan Karşıyaka Deplasmanı Açıklaması:   “Maçın T
 date: 2026-11-29T22:55:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-ilker-alkan-dan-karsiyaka-deplasmani-aciklamasi-macin-temposunu-surekl-e88241.jpg
 lig: kadinlar-1-ligi
-sabit: true
 ---
 İlker Alkan’dan Karşıyaka Deplasmanı Açıklaması:
 
