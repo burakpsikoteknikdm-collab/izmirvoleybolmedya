@@ -5,7 +5,6 @@ image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorsell
 bolum: altyapi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-voleybolda-kazanan-centilmenlik-oldu-ec897c.jpg
-sabit: true
 ---
 VOLEYBOLDA KAZANAN CENTİLMENLİK OLDU!
 
