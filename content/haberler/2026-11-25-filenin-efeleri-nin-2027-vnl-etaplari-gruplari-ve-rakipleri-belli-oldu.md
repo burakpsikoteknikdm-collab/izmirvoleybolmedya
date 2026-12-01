@@ -4,7 +4,6 @@ date: 2026-11-25T12:56:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-25-filenin-efeleri-nin-2027-vnl-etaplari-gruplari-ve-rakipleri-belli-oldu-bc56d6.jpg
 lig: efeler-ligi
 bolum: milli
-sabit: true
 ---
 FİLENİN EFELERİ’NİN 2027 VNL ETAPLARI, GRUPLARI VE RAKİPLERİ BELLİ OLDU!
 
