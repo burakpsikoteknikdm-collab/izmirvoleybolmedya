@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-arkas-spor-dan-9-da-9-tvf-spor-lisesi-ni-3-0-maglup-ederek-namaglup-li-d42618.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-arkas-spor-dan-9-da-9-tvf-spor-lisesi-ni-3-0-maglup-ederek-namaglup-li-ee07fd.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-arkas-spor-dan-9-da-9-tvf-spor-lisesi-ni-3-0-maglup-ederek-namaglup-li-8c6a20.jpg
-sabit: true
 ---
 Arkas Spor’dan 9’da 9! TVF Spor Lisesi’ni 3-0 Mağlup Ederek Namağlup Liderliğini Sürdürdü
 
