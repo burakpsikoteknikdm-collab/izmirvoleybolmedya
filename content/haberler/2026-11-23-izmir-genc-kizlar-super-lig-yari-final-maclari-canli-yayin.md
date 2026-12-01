@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Yarı Final Maçları CANLI YAYIN!"
 date: 2026-11-23T21:31:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-izmir-genc-kizlar-super-lig-yari-final-maclari-canli-yayin-8f87c9.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Yarı Final Maçları CANLI YAYIN! 
 
