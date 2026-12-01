@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-erkekler-1-ligi-9-ed0147.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-erkekler-1-ligi-9-cefd60.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-erkekler-1-ligi-9-d0cb95.jpg
-sabit: true
 ---
 Arabica Coffee House Erkekler 1. Ligi 9. Hafta Sonuçları Açıklandı! 
 
