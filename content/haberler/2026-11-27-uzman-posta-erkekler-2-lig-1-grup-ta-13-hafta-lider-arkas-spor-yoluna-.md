@@ -4,7 +4,6 @@ date: 2026-11-27T14:46:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-27-uzman-posta-erkekler-2-lig-1-grup-ta-13-6bfdc2.jpg
 lig: erkekler-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Erkekler 2. Lig 1. Grup’ta 13. Hafta: Lider Arkas Spor Yoluna Devam Ediyor
 
