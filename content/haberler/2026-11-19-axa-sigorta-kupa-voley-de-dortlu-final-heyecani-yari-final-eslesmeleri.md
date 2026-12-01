@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-19-axa-sigorta-kupa-voley-de-dortlu-final-heyecani-yari-final-eslesmeleri-410a7d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-19-axa-sigorta-kupa-voley-de-dortlu-final-heyecani-yari-final-eslesmeleri-f6afc9.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-19-axa-sigorta-kupa-voley-de-dortlu-final-heyecani-yari-final-eslesmeleri-e09269.jpg
-sabit: true
 ---
 AXA SİGORTA KUPA VOLEY'DE DÖRTLÜ FİNAL HEYECANI! YARI FİNAL EŞLEŞMELERİ BELLİ OLDU
 
