@@ -2,7 +2,6 @@
 title: "24 Kasım Öğretmenler Günü Kutlu Olsun  Bugün, bilgiyle, emekle, sabırla ve sevgiyle geleceğimizin mimarı olan öğretmenlerimizin günü…"
 date: 2026-11-24T09:04:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-24-kasim-ogretmenler-gunu-kutlu-olsun-bugun-bilgiyle-emekle-sabirla-ve-11e081.jpg
-sabit: true
 ---
 24 Kasım Öğretmenler Günü Kutlu Olsun
 
