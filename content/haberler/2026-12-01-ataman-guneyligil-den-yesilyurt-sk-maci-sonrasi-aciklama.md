@@ -3,7 +3,6 @@ title: "Ataman Güneyligil’den Yeşilyurt SK Maçı Sonrası Açıklama:"
 date: 2026-12-01T03:46:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-ataman-guneyligil-den-yesilyurt-sk-maci-sonrasi-aciklama-3bc405.jpg
 lig: kadinlar-1-ligi
-sabit: true
 ---
 Ataman Güneyligil’den Yeşilyurt SK Maçı Sonrası Açıklama: 
 
