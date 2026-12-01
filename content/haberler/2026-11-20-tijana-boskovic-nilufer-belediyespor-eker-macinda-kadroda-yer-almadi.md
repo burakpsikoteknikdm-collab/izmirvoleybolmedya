@@ -3,7 +3,6 @@ title: "Tijana Boskovic, Nilüfer Belediyespor Eker Maçında Kadroda Yer Almad�
 date: 2026-11-20T22:51:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-20-tijana-boskovic-nilufer-belediyespor-eker-macinda-kadroda-yer-almadi-e425eb.jpg
 lig: sultanlar-ligi
-sabit: true
 ---
 Tijana Boskovic, Nilüfer Belediyespor Eker Maçında Kadroda Yer Almadı
 
