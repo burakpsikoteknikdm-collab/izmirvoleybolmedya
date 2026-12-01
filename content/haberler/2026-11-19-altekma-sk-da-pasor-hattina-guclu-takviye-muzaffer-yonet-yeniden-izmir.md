@@ -6,7 +6,6 @@ lig: efeler-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-19-fb-img-1795088799556-f833e3.jpg
-sabit: true
 ---
 ALTEKMA SK'DA PASÖR HATTINA GÜÇLÜ TAKVİYE! MUZAFFER YÖNET YENİDEN İZMİR'DE
 
