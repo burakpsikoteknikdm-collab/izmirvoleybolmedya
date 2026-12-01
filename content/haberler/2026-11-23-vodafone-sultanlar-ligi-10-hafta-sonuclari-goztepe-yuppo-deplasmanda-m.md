@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-vodafone-sultanlar-ligi-10-3bada0.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-vodafone-sultanlar-ligi-10-b37b93.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-vodafone-sultanlar-ligi-10-fd24d3.jpg
-sabit: true
 ---
 Vodafone Sultanlar Ligi 10. Hafta Sonuçları: Göztepe Yuppo Deplasmanda Mağlup Oldu!
 
