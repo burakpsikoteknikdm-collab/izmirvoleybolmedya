@@ -3,7 +3,6 @@ title: "İzmir Voleybol Altyapıları Canlı Yayında! Göztepe B – İzmir DS�
 date: 2026-11-24T13:59:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-izmir-voleybol-altyapilari-canli-yayinda-goztepe-b-izmir-dsi-yari-fina-e12df3.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Voleybol Altyapıları Canlı Yayında! Göztepe B – İzmir DSİ Yarı Final Mücadelesi Ekranlara Geliyor
 
