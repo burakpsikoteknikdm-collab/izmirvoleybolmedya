@@ -3,7 +3,6 @@ title: "İZMİR VOLEYBOL ALTYAPILARI CANLI YAYINDA!"
 date: 2026-11-26T16:20:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-26-izmir-voleybol-altyapilari-canli-yayinda-f0482f.jpg
 bolum: altyapi
-sabit: true
 ---
 İZMİR VOLEYBOL ALTYAPILARI CANLI YAYINDA!
 
