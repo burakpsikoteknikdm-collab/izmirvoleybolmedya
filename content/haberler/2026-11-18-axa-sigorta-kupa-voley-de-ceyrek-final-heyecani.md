@@ -4,7 +4,6 @@ date: 2026-11-18T11:55:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-axa-sigorta-kupa-voley-de-ceyrek-final-heyecani-75b112.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 AXA SİGORTA KUPA VOLEY’DE ÇEYREK FİNAL HEYECANI! 
 
