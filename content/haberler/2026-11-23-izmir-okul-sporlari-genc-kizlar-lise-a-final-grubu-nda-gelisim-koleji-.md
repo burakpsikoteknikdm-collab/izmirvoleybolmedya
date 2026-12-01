@@ -3,7 +3,6 @@ title: "İzmir Okul Sporları Genç Kızlar Lise A Final Grubu’nda Gelişim Ko
 date: 2026-11-23T22:43:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-izmir-okul-sporlari-genc-kizlar-lise-a-final-grubu-nda-gelisim-koleji--f8542c.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Okul Sporları Genç Kızlar Lise A Final Grubu’nda Gelişim Koleji’nden 3-0’lık Galibiyet!
 
