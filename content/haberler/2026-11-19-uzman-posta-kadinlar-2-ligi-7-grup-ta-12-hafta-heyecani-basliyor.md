@@ -4,7 +4,6 @@ date: 2026-11-19T12:36:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-19-mac-sonuclari-20261119-121552-0000-5a8cfd.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 UZMAN POSTA KADINLAR 2. LİGİ 7. GRUP’TA 12. HAFTA HEYECANI BAŞLIYOR!
 
