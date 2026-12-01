@@ -3,7 +3,6 @@ title: "İzmir Yıldız Kızlar Süper Lig Derbisinde Göztepe, Karşıyaka’y�
 date: 2026-11-30T22:10:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-30-izmir-yildiz-kizlar-super-lig-derbisinde-goztepe-karsiyaka-yi-3-1-magl-3aadf3.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Yıldız Kızlar Süper Lig Derbisinde Göztepe, Karşıyaka’yı 3-1 Mağlup Etti!
 
