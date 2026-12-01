@@ -3,7 +3,6 @@ title: "İzmir Küçük Kızlar Süper Lig Yarı Finali Canlı Yayında: Alfa Ga
 date: 2026-11-28T09:29:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-28-izmir-kucuk-kizlar-super-lig-yari-finali-canli-yayinda-alfa-gaziemir-d-0bd09a.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Küçük Kızlar Süper Lig Yarı Finali Canlı Yayında: Alfa Gaziemir – Dokuz Eylül Voleybol
 
