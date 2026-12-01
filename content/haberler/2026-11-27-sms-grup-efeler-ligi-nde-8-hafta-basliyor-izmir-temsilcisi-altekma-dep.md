@@ -4,7 +4,6 @@ date: 2026-11-27T17:42:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-27-sms-grup-efeler-ligi-nde-8-0cee6d.jpg
 lig: efeler-ligi
 bolum: takimlar
-sabit: true
 ---
 SMS Grup Efeler Ligi’nde 8. Hafta Başlıyor: 
 
