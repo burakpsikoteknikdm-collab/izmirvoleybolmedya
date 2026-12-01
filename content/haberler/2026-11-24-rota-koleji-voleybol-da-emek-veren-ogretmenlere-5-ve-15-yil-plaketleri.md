@@ -6,7 +6,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-rota-koleji-voleybol-da-emek-veren-ogretmenlere-5-ve-15-60c829.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-rota-koleji-voleybol-da-emek-veren-ogretmenlere-5-ve-15-4eb20f.jpg
-sabit: true
 ---
 Rota Koleji Voleybol’da Emek Veren Öğretmenlere 5 ve 15. Yıl Plaketleri Takdim Edildi
 
