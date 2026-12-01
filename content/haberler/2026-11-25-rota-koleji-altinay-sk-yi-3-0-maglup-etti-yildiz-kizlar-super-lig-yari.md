@@ -3,7 +3,6 @@ title: "ROTA KOLEJİ, ALTINAY SK’YI 3-0 MAĞLUP ETTİ!   YILDIZ KIZLAR SÜPER
 date: 2026-11-25T21:12:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-25-rota-koleji-altinay-sk-yi-3-0-maglup-etti-yildiz-kizlar-super-lig-yari-5ad3bd.jpg
 bolum: altyapi
-sabit: true
 ---
 ROTA KOLEJİ, ALTINAY SK’YI 3-0 MAĞLUP ETTİ! 
 
