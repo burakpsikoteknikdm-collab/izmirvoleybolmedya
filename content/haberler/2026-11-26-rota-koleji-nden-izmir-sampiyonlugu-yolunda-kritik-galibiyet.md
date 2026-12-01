@@ -3,7 +3,6 @@ title: "ROTA KOLEJİ’NDEN İZMİR ŞAMPİYONLUĞU YOLUNDA KRİTİK GALİBİYET
 date: 2026-11-26T15:26:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-26-rota-koleji-nden-izmir-sampiyonlugu-yolunda-kritik-galibiyet-5b7e0d.jpg
 bolum: altyapi
-sabit: true
 ---
 ROTA KOLEJİ’NDEN İZMİR ŞAMPİYONLUĞU YOLUNDA KRİTİK GALİBİYET!
 
