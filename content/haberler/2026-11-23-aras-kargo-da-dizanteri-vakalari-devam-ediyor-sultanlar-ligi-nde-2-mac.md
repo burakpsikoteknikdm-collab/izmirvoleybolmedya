@@ -4,7 +4,6 @@ date: 2026-11-23T23:22:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-file-00000000d5c082108198ac27560ce4cd-7c7b90.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 Aras Kargo’da Dizanteri Vakaları Devam Ediyor! Sultanlar Ligi’nde 2 Maç İçin Erteleme Talebi
 
