@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-kadinlar-1-ligi-9-42c449.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-kadinlar-1-ligi-9-cbb08e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-23-arabica-coffee-house-kadinlar-1-ligi-9-1a5b9b.jpg
-sabit: true
 ---
 Arabica Coffee House Kadınlar 1. Ligi 9. Hafta Sonuçları Açıklandı! 
 
