@@ -3,7 +3,6 @@ title: "Berna ve Ferhat Büyükpamukçu’nun Acı Günü"
 date: 2026-11-26T23:56:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-26-berna-ve-ferhat-buyukpamukcu-nun-aci-gunu-07d8c0.jpg
 bolum: gundem
-sabit: true
 ---
 Berna ve Ferhat Büyükpamukçu’nun Acı Günü
 
