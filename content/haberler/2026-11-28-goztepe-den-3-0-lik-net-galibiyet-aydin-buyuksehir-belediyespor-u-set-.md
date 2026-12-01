@@ -6,7 +6,6 @@ lig: kadinlar-2-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-28-goztepe-den-3-0-lik-net-galibiyet-aydin-buyuksehir-belediyespor-u-set--fbd9de.jpg
-sabit: true
 ---
 Göztepe’den 3-0’lık Net Galibiyet! Aydın Büyükşehir Belediyespor’u Set Vermeden Geçti
 
