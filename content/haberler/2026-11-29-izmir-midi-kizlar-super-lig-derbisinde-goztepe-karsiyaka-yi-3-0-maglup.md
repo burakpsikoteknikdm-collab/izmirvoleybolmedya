@@ -6,7 +6,6 @@ bolum: altyapi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-izmir-midi-kizlar-super-lig-derbisinde-goztepe-karsiyaka-yi-3-0-maglup-846ad2.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-izmir-midi-kizlar-super-lig-derbisinde-goztepe-karsiyaka-yi-3-0-maglup-739abd.jpg
-sabit: true
 ---
 İzmir Midi Kızlar Süper Lig Derbisinde Göztepe, Karşıyaka’yı 3-0 Mağlup Etti
 
