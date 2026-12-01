@@ -7,7 +7,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-arkas-spor-dan-3-0-lik-galibiyet-milas-belediyespor-karsisinda-evinde--f33138.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-arkas-spor-dan-3-0-lik-galibiyet-milas-belediyespor-karsisinda-evinde--d9d0ce.jpg
-sabit: true
 ---
 ARKAS SPOR'DAN 3-0'LIK GALİBİYET! MİLAS BELEDİYESPOR KARŞISINDA EVİNDE KAZANDI
 
