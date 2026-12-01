@@ -4,7 +4,6 @@ date: 2026-11-28T21:24:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-28-ates-wind-power-bergama-belediyespor-dan-deplasmanda-3-1-lik-galibiyet-2528b1.jpg
 lig: kadinlar-1-ligi
 bolum: takimlar
-sabit: true
 ---
 Ateş Wind Power Bergama Belediyespor’dan Deplasmanda 3-1’lik Galibiyet!
 
