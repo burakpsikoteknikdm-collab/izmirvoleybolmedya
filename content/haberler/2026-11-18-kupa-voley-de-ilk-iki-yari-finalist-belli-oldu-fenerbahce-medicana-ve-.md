@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-kupa-voley-de-ilk-iki-yari-finalist-belli-oldu-fenerbahce-medicana-ve--5541d1.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-kupa-voley-de-ilk-iki-yari-finalist-belli-oldu-fenerbahce-medicana-ve--7e4ce0.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-18-kupa-voley-de-ilk-iki-yari-finalist-belli-oldu-fenerbahce-medicana-ve--0f7d0e.jpg
-sabit: true
 ---
 KUPA VOLEY’DE İLK İKİ YARI FİNALİST BELLİ OLDU! 
 
