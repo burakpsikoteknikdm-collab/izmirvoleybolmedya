@@ -7,7 +7,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-arkas-spor-akhisar-gucu-nu-3-0-maglup-etti-96f922.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-arkas-spor-akhisar-gucu-nu-3-0-maglup-etti-6a7a24.jpg
-sabit: true
 ---
 Arkas Spor, Akhisar Gücü’nü 3-0 Mağlup Etti
 
