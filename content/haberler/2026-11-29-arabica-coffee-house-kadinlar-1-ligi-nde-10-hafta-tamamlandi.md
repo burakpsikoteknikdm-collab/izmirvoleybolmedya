@@ -7,7 +7,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-arabica-coffee-house-kadinlar-1-ligi-nde-10-f7fb91.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-29-arabica-coffee-house-kadinlar-1-ligi-nde-10-c78fe9.jpg
-sabit: true
 ---
 Arabica Coffee House Kadınlar 1. Ligi’nde 10. Hafta Tamamlandı! 
 
