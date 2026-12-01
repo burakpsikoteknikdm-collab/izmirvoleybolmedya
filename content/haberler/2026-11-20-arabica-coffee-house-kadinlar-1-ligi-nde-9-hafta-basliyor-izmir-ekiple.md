@@ -4,7 +4,6 @@ date: 2026-11-20T17:38:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-20-arabica-coffee-house-kadinlar-1-ligi-nde-9-f4fdf0.jpg
 lig: kadinlar-1-ligi
 bolum: takimlar
-sabit: true
 ---
 ARABICA COFFEE HOUSE KADINLAR 1. LİGİ'NDE 9. HAFTA BAŞLIYOR! İZMİR EKİPLERİNİ ZORLU MAÇLAR BEKLİYOR
 
