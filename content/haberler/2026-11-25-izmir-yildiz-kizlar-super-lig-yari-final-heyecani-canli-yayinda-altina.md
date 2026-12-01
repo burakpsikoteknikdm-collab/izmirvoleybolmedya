@@ -3,7 +3,6 @@ title: "İzmir Yıldız Kızlar Süper Lig Yarı Final Heyecanı Canlı Yayında
 date: 2026-11-25T09:35:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-25-izmir-yildiz-kizlar-super-lig-yari-final-heyecani-canli-yayinda-altina-7903ec.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Yıldız Kızlar Süper Lig Yarı Final Heyecanı Canlı Yayında! Altınay SK – Rota Koleji
 
