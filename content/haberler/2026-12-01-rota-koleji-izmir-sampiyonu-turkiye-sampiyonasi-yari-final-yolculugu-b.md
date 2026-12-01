@@ -6,6 +6,7 @@ bolum: altyapi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-rota-koleji-izmir-sampiyonu-turkiye-sampiyonasi-yari-final-yolculugu-b-3b4db4.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-rota-koleji-izmir-sampiyonu-turkiye-sampiyonasi-yari-final-yolculugu-b-563563.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-rota-koleji-izmir-sampiyonu-turkiye-sampiyonasi-yari-final-yolculugu-b-5182c8.jpg
 sabit: true
 ---
 ROTA KOLEJİ İZMİR ŞAMPİYONU! TÜRKİYE ŞAMPİYONASI YARI FİNAL YOLCULUĞU BAŞLIYOR
