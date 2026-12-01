@@ -3,7 +3,6 @@ title: "KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE TEOS, KARŞIYAKA'YI 3-1 MA�
 date: 2026-11-22T22:37:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-22-kucuk-kizlar-super-lig-yari-finalinde-teos-karsiyaka-yi-3-1-maglup-ett-e38ceb.jpg
 bolum: altyapi
-sabit: true
 ---
 KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE TEOS, KARŞIYAKA'YI 3-1 MAĞLUP ETTİ!
 
