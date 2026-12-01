@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-altekma-dan-nefes-kesen-geri-donus-sungurlu-belediyespor-u-3-2-maglup--2ddec7.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-altekma-dan-nefes-kesen-geri-donus-sungurlu-belediyespor-u-3-2-maglup--a5f903.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-21-altekma-dan-nefes-kesen-geri-donus-sungurlu-belediyespor-u-3-2-maglup--91d0a9.jpg
-sabit: true
 ---
 ALTEKMA'DAN NEFES KESEN GERİ DÖNÜŞ! SUNGURLU BELEDİYESPOR'U 3-2 MAĞLUP ETTİ
 
