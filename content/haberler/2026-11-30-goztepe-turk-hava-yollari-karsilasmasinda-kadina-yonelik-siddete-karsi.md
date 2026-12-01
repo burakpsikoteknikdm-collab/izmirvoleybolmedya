@@ -6,7 +6,6 @@ lig: sultanlar-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-30-goztepe-turk-hava-yollari-karsilasmasinda-kadina-yonelik-siddete-karsi-b124cd.jpg
-sabit: true
 ---
 Göztepe – Türk Hava Yolları Karşılaşmasında Kadına Yönelik Şiddete Karşı Farkındalık Mesajı
 Şiddetsiz Bir Yaşam Saygıyla Mümkün!
