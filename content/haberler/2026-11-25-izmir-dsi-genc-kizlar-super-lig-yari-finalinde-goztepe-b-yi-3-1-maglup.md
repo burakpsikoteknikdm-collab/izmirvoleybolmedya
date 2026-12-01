@@ -3,7 +3,6 @@ title: "İZMİR DSİ, GENÇ KIZLAR SÜPER LİG YARI FİNALİNDE GÖZTEPE B’Yİ
 date: 2026-11-25T00:34:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-11-24-izmir-dsi-genc-kizlar-super-lig-yari-finalinde-goztepe-b-yi-3-1-maglup-f48ac3.jpg
 bolum: altyapi
-sabit: true
 ---
 İZMİR DSİ, GENÇ KIZLAR SÜPER LİG YARI FİNALİNDE GÖZTEPE B’Yİ 3-1 MAĞLUP ETTİ!
 
