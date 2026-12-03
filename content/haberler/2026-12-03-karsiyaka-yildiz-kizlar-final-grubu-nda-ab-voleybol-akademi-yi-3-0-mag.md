@@ -19,7 +19,7 @@ Maçın set sonuçları:
 
 Maç sonucu: Karşıyaka 3-0 Ab Voleybol Akademi.
 
-Karşıyaka Yıldız Kızlar Takımı, Yarı Final A Grubu'nu 10 Puanla Göztepe'nin ardından ikinci sırada tamamlayarak adını Final Grubu'na yazdırdı.
+Karşıyaka Yıldız Kızlar Takımı, Yarı Final A Grubu'nu 11 Puanla Göztepe'nin ardından ikinci sırada tamamlayarak adını Final Grubu'na yazdırdı.
 
 İzmir Altyapı Voleybolunda Final Heyecanı!
 
