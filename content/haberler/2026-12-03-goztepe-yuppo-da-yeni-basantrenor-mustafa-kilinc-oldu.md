@@ -1,9 +1,11 @@
 ---
 title: "Göztepe Yuppo'da Yeni Başantrenör Mustafa Kılınç Oldu!"
 date: 2026-12-03T18:03:00.000+03:00
-image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-goztepe-yuppo-da-yeni-basantrenor-mustafa-kilinc-oldu-044452.jpg
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-goztepe-yuppo-da-yeni-basantrenor-mustafa-kilinc-oldu-13a32d.jpg
 lig: sultanlar-ligi
 bolum: takimlar
+galeri:
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-goztepe-yuppo-da-yeni-basantrenor-mustafa-kilinc-oldu-044452.jpg
 sabit: true
 ---
 Göztepe Yuppo'da Yeni Başantrenör Mustafa Kılınç Oldu!
