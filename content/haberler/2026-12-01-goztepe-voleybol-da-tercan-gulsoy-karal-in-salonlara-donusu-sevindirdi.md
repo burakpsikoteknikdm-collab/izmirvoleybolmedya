@@ -7,7 +7,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-goztepe-voleybol-da-tercan-gulsoy-karal-in-salonlara-donusu-sevindirdi-7f4ce5.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-goztepe-voleybol-da-tercan-gulsoy-karal-in-salonlara-donusu-sevindirdi-29c08d.jpg
-sabit: true
 ---
 GÖZTEPE VOLEYBOL’DA TERCAN GÜLSOY KARAL’IN SALONLARA DÖNÜŞÜ SEVİNDİRDİ!
 
