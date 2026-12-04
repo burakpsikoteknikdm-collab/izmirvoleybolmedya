@@ -3,7 +3,6 @@ title: "GÖZTEPE A YILDIZ KIZLAR’DA NAMAĞLUP FİNALDE! GELİŞİM KOLEJİ’N
 date: 2026-12-02T21:16:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-02-goztepe-a-yildiz-kizlar-da-namaglup-finalde-gelisim-koleji-ni-3-0-magl-ba65e2.jpg
 bolum: altyapi
-sabit: true
 ---
 GÖZTEPE A YILDIZ KIZLAR’DA NAMAĞLUP FİNALDE! GELİŞİM KOLEJİ’Nİ 3-0 MAĞLUP ETTİ
 
