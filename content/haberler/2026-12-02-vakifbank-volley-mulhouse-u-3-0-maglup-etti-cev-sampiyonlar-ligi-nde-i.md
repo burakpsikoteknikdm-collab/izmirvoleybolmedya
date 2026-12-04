@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-vakifbank-volley-mulhouse-u-3-0-maglup-etti-cev-sampiyonlar-ligi-nde-i-ca15d4.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-vakifbank-volley-mulhouse-u-3-0-maglup-etti-cev-sampiyonlar-ligi-nde-i-9727cb.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-vakifbank-volley-mulhouse-u-3-0-maglup-etti-cev-sampiyonlar-ligi-nde-i-4827df.jpg
-sabit: true
 ---
 VAKIFBANK, VOLLEY MULHOUSE’U 3-0 MAĞLUP ETTİ! CEV ŞAMPİYONLAR LİGİ’NDE İKİDE İKİ
 
