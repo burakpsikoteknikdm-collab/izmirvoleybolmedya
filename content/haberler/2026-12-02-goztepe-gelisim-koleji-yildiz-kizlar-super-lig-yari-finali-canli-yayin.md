@@ -3,7 +3,6 @@ title: "GÖZTEPE & GELİŞİM KOLEJİ YILDIZ KIZLAR SÜPER LİG YARI FİNALİ CA
 date: 2026-12-02T00:18:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-goztepe-gelisim-koleji-yildiz-kizlar-super-lig-yari-finali-canli-yayin-f5fc5f.jpg
 bolum: altyapi
-sabit: true
 ---
 GÖZTEPE & GELİŞİM KOLEJİ YILDIZ KIZLAR SÜPER LİG YARI FİNALİ CANLI YAYINDA!
 
