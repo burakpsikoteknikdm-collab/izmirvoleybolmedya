@@ -6,7 +6,6 @@ lig: sultanlar-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-goztepe-den-24-kasim-ogretmenler-gunu-nde-100-ogretmene-spor-daveti-cb0f77.jpg
-sabit: true
 ---
 Göztepe’den 24 Kasım Öğretmenler Günü’nde 100 Öğretmene Spor Daveti
 
