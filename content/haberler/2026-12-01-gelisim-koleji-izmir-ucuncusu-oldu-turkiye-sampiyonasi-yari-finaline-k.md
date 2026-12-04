@@ -3,7 +3,6 @@ title: "GELİŞİM KOLEJİ İZMİR ÜÇÜNCÜSÜ OLDU! TÜRKİYE ŞAMPİYONASI Y
 date: 2026-12-01T19:23:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-gelisim-koleji-izmir-ucuncusu-oldu-turkiye-sampiyonasi-yari-finaline-k-9c4af6.jpg
 bolum: altyapi
-sabit: true
 ---
 GELİŞİM KOLEJİ İZMİR ÜÇÜNCÜSÜ OLDU! TÜRKİYE ŞAMPİYONASI YARI FİNALİNE KATILACAK
 
