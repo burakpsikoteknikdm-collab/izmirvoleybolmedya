@@ -3,7 +3,6 @@ title: "GÖZTEPE MİDİ KIZLAR’DAN NET GALİBİYET! DOST’U 3-0 MAĞLUP ETTİ
 date: 2026-12-02T23:02:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-02-goztepe-midi-kizlar-dan-net-galibiyet-dost-u-3-0-maglup-etti-2279ea.jpg
 bolum: altyapi
-sabit: true
 ---
 GÖZTEPE MİDİ KIZLAR’DAN NET GALİBİYET! DOST’U 3-0 MAĞLUP ETTİ
 
