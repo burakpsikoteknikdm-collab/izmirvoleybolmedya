@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-arabica-coffee-house-erkekler-1-ligi-nde-10-7486ac.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-arabica-coffee-house-erkekler-1-ligi-nde-10-a22aed.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-01-arabica-coffee-house-erkekler-1-ligi-nde-10-5d1f0a.jpg
-sabit: true
 ---
 Arabica Coffee House Erkekler 1. Ligi’nde 10. Hafta Sona Erdi! 
 
