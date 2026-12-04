@@ -3,7 +3,6 @@ title: "İZMİR YILDIZ KIZLAR SÜPER LİG YARI FİNAL KARŞILAŞMALARI CANLI YAY
 date: 2026-12-03T01:21:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-02-izmir-yildiz-kizlar-super-lig-yari-final-karsilasmalari-canli-yayinda-266509.jpg
 bolum: altyapi
-sabit: true
 ---
 İZMİR YILDIZ KIZLAR SÜPER LİG YARI FİNAL KARŞILAŞMALARI CANLI YAYINDA!
 
