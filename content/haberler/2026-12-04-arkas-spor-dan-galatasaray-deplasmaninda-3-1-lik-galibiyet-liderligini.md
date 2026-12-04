@@ -19,7 +19,9 @@ Bu sonuçla Arkas Spor, deplasmanda aldığı değerli üç puanla Arabica Coffe
 MAÇ SONUCU
 
 Galatasaray 1-3 Arkas Spor
+
 Set Sonuçları:
+
  ● Set: 16-25
  ● Set: 18-25
  ● Set: 25-23
