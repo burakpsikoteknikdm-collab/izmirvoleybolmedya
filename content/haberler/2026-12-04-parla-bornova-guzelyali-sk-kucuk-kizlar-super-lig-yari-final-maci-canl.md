@@ -1,7 +1,9 @@
 ---
 title: "Parla Bornova – Güzelyalı SK Küçük Kızlar Süper Lig Yarı Final Maçı  CANLI YAYINDA!"
 date: 2026-12-04T13:11:00.000+03:00
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-parla-bornova-guzelyali-sk-kucuk-kizlar-super-lig-yari-final-maci-canl-4920fa.jpg
 bolum: altyapi
+sabit: true
 ---
 Parla Bornova – Güzelyalı SK Küçük Kızlar Süper Lig Yarı Final Maçı 
 CANLI YAYINDA!
