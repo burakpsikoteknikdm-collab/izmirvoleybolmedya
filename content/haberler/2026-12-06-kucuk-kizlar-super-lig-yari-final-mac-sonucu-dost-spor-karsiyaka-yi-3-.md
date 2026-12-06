@@ -3,6 +3,7 @@ title: "KÜÇÜK KIZLAR SÜPER LİG YARI FİNAL MAÇ SONUCU: DOST SPOR, KARŞIYA
 date: 2026-12-06T13:55:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-img-20261206-wa0027-2-4f3ef3.jpg
 bolum: altyapi
+sabit: true
 ---
 KÜÇÜK KIZLAR SÜPER LİG YARI FİNAL MAÇ SONUCU: DOST SPOR, KARŞIYAKA’YI 3-0 MAĞLUP ETTİ! 
 
