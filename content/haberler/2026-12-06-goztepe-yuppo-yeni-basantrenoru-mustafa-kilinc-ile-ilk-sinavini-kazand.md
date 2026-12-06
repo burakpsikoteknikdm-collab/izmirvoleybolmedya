@@ -4,6 +4,10 @@ date: 2026-12-06T22:21:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-97a8ac.jpg
 lig: sultanlar-ligi
 bolum: takimlar
+galeri:
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-ad2de7.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-b3d1a6.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-fdf6e8.jpg
 sabit: true
 ---
 GÖZTEPE YUPPO, YENİ BAŞANTRENÖRÜ MUSTAFA KILINÇ İLE İLK SINAVINI KAZANDI!
