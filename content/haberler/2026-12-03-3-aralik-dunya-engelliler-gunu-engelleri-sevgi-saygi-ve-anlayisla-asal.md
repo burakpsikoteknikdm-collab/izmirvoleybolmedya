@@ -3,7 +3,6 @@ title: "3 ARALIK DÜNYA ENGELLİLER GÜNÜ: ENGELLERİ SEVGİ, SAYGI VE ANLAYIŞ
 date: 2026-12-03T10:17:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-3-aralik-dunya-engelliler-gunu-engelleri-sevgi-saygi-ve-anlayisla-asal-5e9b95.jpg
 bolum: gundem
-sabit: true
 ---
 3 ARALIK DÜNYA ENGELLİLER GÜNÜ: ENGELLERİ SEVGİ, SAYGI VE ANLAYIŞLA AŞALIM!
 
