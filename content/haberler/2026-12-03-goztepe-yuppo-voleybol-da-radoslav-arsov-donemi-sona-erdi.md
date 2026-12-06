@@ -4,7 +4,6 @@ date: 2026-12-03T17:38:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-goztepe-yuppo-voleybol-da-radoslav-arsov-donemi-sona-erdi-866116.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 Göztepe Yuppo Voleybol'da Radoslav Arsov Dönemi Sona Erdi!
 
