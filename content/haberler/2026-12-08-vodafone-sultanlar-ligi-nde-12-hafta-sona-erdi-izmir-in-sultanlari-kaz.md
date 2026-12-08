@@ -10,7 +10,9 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-vodafone-sultanlar-ligi-nde-12-2e6018.jpg
 sabit: true
 ---
-Vodafone Sultanlar Ligi’nde 12. Hafta Sona Erdi! İzmir’in Sultanları Kazanmaya Devam Ediyor
+Vodafone Sultanlar Ligi’nde 12. Hafta Sona Erdi! 
+
+İzmir’in Sultanları Kazanmaya Devam Ediyor
 
 Vodafone Sultanlar Ligi'nde 12. hafta, dün oynanan Aras Kargo – Beşiktaş karşılaşmasıyla tamamlandı. Birbirinden çekişmeli mücadelelere sahne olan haftada takımlar lig sıralamasında önemli puanlar için sahaya çıktı.
 
