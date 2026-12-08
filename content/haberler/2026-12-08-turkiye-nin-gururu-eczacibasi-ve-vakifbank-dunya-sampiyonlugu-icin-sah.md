@@ -1,6 +1,7 @@
 ---
 title: "Türkiye’nin Gururu Eczacıbaşı ve VakıfBank, Dünya Şampiyonluğu İçin Sahaya Çıkıyor!"
 date: 2026-12-08T14:27:00.000+03:00
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-turkiye-nin-gururu-eczacibasi-ve-vakifbank-dunya-sampiyonlugu-icin-sah-ca81bd.jpg
 bolum: takimlar
 sabit: true
 ---
