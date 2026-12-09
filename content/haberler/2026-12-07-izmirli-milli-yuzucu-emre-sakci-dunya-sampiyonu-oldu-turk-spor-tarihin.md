@@ -3,7 +3,6 @@ title: "İZMİRLİ MİLLİ YÜZÜCÜ EMRE SAKÇI DÜNYA ŞAMPİYONU OLDU! TÜRK 
 date: 2026-12-07T11:54:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-izmirli-milli-yuzucu-emre-sakci-dunya-sampiyonu-oldu-turk-spor-tarihin-8143cd.jpg
 bolum: spor
-sabit: true
 ---
 İZMİRLİ MİLLİ YÜZÜCÜ EMRE SAKÇI DÜNYA ŞAMPİYONU OLDU! TÜRK SPOR TARİHİNE GEÇTİ
 
