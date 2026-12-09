@@ -4,7 +4,6 @@ date: 2026-12-06T21:15:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-uzman-posta-kadinlar-2-29dd89.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 UZMAN POSTA KADINLAR 2. LİG’DE TURGUTLU BELEDİYESPOR’DAN ÖNEMLİ GALİBİYET!
 
