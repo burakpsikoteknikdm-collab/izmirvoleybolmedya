@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-ad2de7.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-b3d1a6.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-goztepe-yuppo-yeni-basantrenoru-mustafa-kilinc-ile-ilk-sinavini-kazand-fdf6e8.jpg
-sabit: true
 ---
 GÖZTEPE YUPPO, YENİ BAŞANTRENÖRÜ MUSTAFA KILINÇ İLE İLK SINAVINI KAZANDI!
 
