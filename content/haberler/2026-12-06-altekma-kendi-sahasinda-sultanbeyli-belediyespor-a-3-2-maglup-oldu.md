@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-05-altekma-kendi-sahasinda-sultanbeyli-belediyespor-a-3-2-maglup-oldu-a47601.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-05-altekma-kendi-sahasinda-sultanbeyli-belediyespor-a-3-2-maglup-oldu-e30ae6.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-05-altekma-kendi-sahasinda-sultanbeyli-belediyespor-a-3-2-maglup-oldu-004c0e.jpg
-sabit: true
 ---
 ALTEKMA KENDİ SAHASINDA SULTANBEYLİ BELEDİYESPOR’A 3-2 MAĞLUP OLDU!
 
