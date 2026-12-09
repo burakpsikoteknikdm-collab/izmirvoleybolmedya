@@ -3,7 +3,6 @@ title: "Genç Kızlar Süper Lig Yarı Finalinde Karşıyaka ile Göztepe B Kar�
 date: 2026-12-07T23:56:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-genc-kizlar-super-lig-yari-finalinde-karsiyaka-ile-goztepe-b-karsi-kar-5ef3e0.jpg
 bolum: altyapi
-sabit: true
 ---
 Genç Kızlar Süper Lig Yarı Finalinde Karşıyaka ile Göztepe B Karşı Karşıya!
 
