@@ -3,7 +3,6 @@ title: "KARŞIYAKA – DOST SPOR MAÇI CANLI YAYINDA! KÜÇÜK KIZLAR SÜPER Lİ
 date: 2026-12-06T09:21:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-karsiyaka-dost-spor-maci-canli-yayinda-kucuk-kizlar-super-lig-yari-fin-f680c6.jpg
 bolum: altyapi
-sabit: true
 ---
 KARŞIYAKA – DOST SPOR MAÇI CANLI YAYINDA! KÜÇÜK KIZLAR SÜPER LİG YARI FİNAL HEYECANI İZMİR VOLEYBOL MEDYA’DA
 
