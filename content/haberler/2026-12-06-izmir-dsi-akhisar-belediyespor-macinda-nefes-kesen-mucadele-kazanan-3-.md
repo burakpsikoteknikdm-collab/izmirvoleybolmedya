@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-izmir-dsi-akhisar-belediyespor-macinda-nefes-kesen-mucadele-kazanan-3--fb9634.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-izmir-dsi-akhisar-belediyespor-macinda-nefes-kesen-mucadele-kazanan-3--a2e99d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-izmir-dsi-akhisar-belediyespor-macinda-nefes-kesen-mucadele-kazanan-3--2f2af7.jpg
-sabit: true
 ---
 İZMİR DSİ – AKHİSAR BELEDİYESPOR MAÇINDA NEFES KESEN MÜCADELE! KAZANAN 3-2 İLE AKHİSAR OLDU
 
