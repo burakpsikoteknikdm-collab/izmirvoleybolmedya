@@ -3,7 +3,6 @@ title: "KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE DOKUZ EYLÜL VOLEYBOL’DAN
 date: 2026-12-06T21:41:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-kucuk-kizlar-super-lig-yari-finalinde-dokuz-eylul-voleybol-dan-onemli--6f27b0.jpg
 bolum: altyapi
-sabit: true
 ---
 KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE DOKUZ EYLÜL VOLEYBOL’DAN ÖNEMLİ GALİBİYET!
 
