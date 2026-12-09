@@ -3,7 +3,6 @@ title: "Rota Koleji Yıldız Kızlar'da Namağlup Lider! Final Grubu'na Yükseld
 date: 2026-12-03T21:42:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-rota-koleji-yildiz-kizlar-da-namaglup-lider-final-grubu-na-yukseldi-3bb7cc.jpg
 bolum: altyapi
-sabit: true
 ---
 Rota Koleji Yıldız Kızlar'da Namağlup Lider! Final Grubu'na Yükseldi
 
