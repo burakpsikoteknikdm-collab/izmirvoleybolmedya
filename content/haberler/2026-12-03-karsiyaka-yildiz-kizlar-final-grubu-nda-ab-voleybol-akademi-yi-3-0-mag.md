@@ -3,7 +3,6 @@ title: "Karşıyaka Yıldız Kızlar Final Grubu'nda! Ab Voleybol Akademi'yi 3-0
 date: 2026-12-03T22:59:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-karsiyaka-yildiz-kizlar-final-grubu-nda-ab-voleybol-akademi-yi-3-0-mag-042404.jpg
 bolum: altyapi
-sabit: true
 ---
 Karşıyaka Yıldız Kızlar Final Grubu'nda! Ab Voleybol Akademi'yi 3-0 Mağlup Etti
 
