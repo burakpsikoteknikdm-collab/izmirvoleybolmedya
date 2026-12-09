@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-goztepe-yuppo-dan-sehrimin-takimi-projesi-izmir-in-sultanlari-ogrencil-dd41c0.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-goztepe-yuppo-dan-sehrimin-takimi-projesi-izmir-in-sultanlari-ogrencil-ea6d72.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-goztepe-yuppo-dan-sehrimin-takimi-projesi-izmir-in-sultanlari-ogrencil-28883a.jpg
-sabit: true
 ---
 Göztepe Yuppo'dan Şehrimin Takımı Projesi! 
 
