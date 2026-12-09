@@ -3,7 +3,6 @@ title: "GENÇ KIZLAR SÜPER LİG YARI FİNAL HEYECANI İZMİR VOLEYBOL MEDYA’D
 date: 2026-12-07T10:17:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-genc-kizlar-super-lig-yari-final-heyecani-izmir-voleybol-medya-da-canl-79720a.jpg
 bolum: altyapi
-sabit: true
 ---
 GENÇ KIZLAR SÜPER LİG YARI FİNAL HEYECANI İZMİR VOLEYBOL MEDYA’DA CANLI YAYINLANACAK!
 
