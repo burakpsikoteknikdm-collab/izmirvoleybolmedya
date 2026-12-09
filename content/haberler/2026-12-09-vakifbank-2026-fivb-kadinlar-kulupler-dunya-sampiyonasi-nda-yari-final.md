@@ -6,6 +6,7 @@ lig: sultanlar-ligi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-vakifbank-2026-fivb-kadinlar-kulupler-dunya-sampiyonasi-nda-yari-final-00238e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-vakifbank-2026-fivb-kadinlar-kulupler-dunya-sampiyonasi-nda-yari-final-72984a.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-vakifbank-2026-fivb-kadinlar-kulupler-dunya-sampiyonasi-nda-yari-final-b0cd88.jpg
 sabit: true
 ---
 VakıfBank, 2026 FIVB Kadınlar Kulüpler Dünya Şampiyonası’nda Yarı Finalde!
