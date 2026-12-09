@@ -6,7 +6,6 @@ lig: sultanlar-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-goztepe-yuppo-da-yeni-basantrenor-mustafa-kilinc-oldu-044452.jpg
-sabit: true
 ---
 Göztepe Yuppo'da Yeni Başantrenör Mustafa Kılınç Oldu!
 
