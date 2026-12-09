@@ -3,7 +3,6 @@ title: "ALFA DERBİSİ CANLI YAYINDA! ALFA BETA – ALFA GAZİEMİR KÜÇÜK KIZ
 date: 2026-12-04T23:22:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-alfa-derbisi-canli-yayinda-alfa-beta-alfa-gaziemir-kucuk-kizlar-super--317750.jpg
 bolum: altyapi
-sabit: true
 ---
 ALFA DERBİSİ CANLI YAYINDA! ALFA BETA – ALFA GAZİEMİR KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE KARŞILAŞIYOR
 
