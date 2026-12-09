@@ -4,7 +4,6 @@ date: 2026-12-07T00:57:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-galibiyetimizden-kareler-goztepeyuppo-izmirinsultanlari-yuppo-com-2-ff70c0.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 GÖZTEPE YUPPO BAŞANTRENÖRÜ MUSTAFA KILINÇ’TAN MAÇ SONU AÇIKLAMASI: “KIZLAR ÇOK İYİ BİR İŞ YAPTI”
 
