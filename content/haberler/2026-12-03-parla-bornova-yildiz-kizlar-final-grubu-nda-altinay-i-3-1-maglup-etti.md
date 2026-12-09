@@ -3,7 +3,6 @@ title: "Parla Bornova Yıldız Kızlar Final Grubu'nda! Altınay'ı 3-1 Mağlup 
 date: 2026-12-03T23:23:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-03-parla-bornova-yildiz-kizlar-final-grubu-nda-altinay-i-3-1-maglup-etti-3bd008.jpg
 bolum: altyapi
-sabit: true
 ---
 Parla Bornova Yıldız Kızlar Final Grubu'nda! Altınay'ı 3-1 Mağlup Etti
 
