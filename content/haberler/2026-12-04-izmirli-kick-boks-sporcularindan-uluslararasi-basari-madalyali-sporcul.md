@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-izmirli-kick-boks-sporcularindan-uluslararasi-basari-madalyali-sporcul-effb3a.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-izmirli-kick-boks-sporcularindan-uluslararasi-basari-madalyali-sporcul-bfd41c.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-izmirli-kick-boks-sporcularindan-uluslararasi-basari-madalyali-sporcul-87fab5.jpg
-sabit: true
 ---
 İZMİRLİ KİCK BOKS SPORCULARINDAN ULUSLARARASI BAŞARI! MADALYALI SPORCULARDAN İL MÜDÜRÜ MURAT ESKİCİ’YE ZİYARET
 
