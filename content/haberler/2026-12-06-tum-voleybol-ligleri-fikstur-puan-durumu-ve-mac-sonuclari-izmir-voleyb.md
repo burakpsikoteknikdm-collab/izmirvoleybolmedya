@@ -4,7 +4,6 @@ date: 2026-12-06T22:39:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-06-tum-voleybol-ligleri-fikstur-puan-durumu-ve-mac-sonuclari-izmir-voleyb-006b8a.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 TÜM VOLEYBOL LİGLERİ, FİKSTÜR, PUAN DURUMU VE MAÇ SONUÇLARI İZMİR VOLEYBOL MEDYA’DA!
 
