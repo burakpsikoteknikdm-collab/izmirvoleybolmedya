@@ -3,7 +3,6 @@ title: "ALFA DERBİSİNDE KAZANAN ALFA BETA! ALFA GAZİEMİR’İ 3-1 MAĞLUP ET
 date: 2026-12-05T23:30:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-05-alfa-derbisinde-kazanan-alfa-beta-alfa-gaziemir-i-3-1-maglup-etti-ae73b4.jpg
 bolum: altyapi
-sabit: true
 ---
 ALFA DERBİSİNDE KAZANAN ALFA BETA! ALFA GAZİEMİR’İ 3-1 MAĞLUP ETTİ
 
