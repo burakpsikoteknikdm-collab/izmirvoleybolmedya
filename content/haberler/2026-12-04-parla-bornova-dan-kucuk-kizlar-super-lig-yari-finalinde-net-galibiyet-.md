@@ -3,7 +3,6 @@ title: "PARLA BORNOVA’DAN KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE NET GAL
 date: 2026-12-04T21:07:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-parla-bornova-dan-kucuk-kizlar-super-lig-yari-finalinde-net-galibiyet--782e39.jpg
 bolum: altyapi
-sabit: true
 ---
 PARLA BORNOVA’DAN KÜÇÜK KIZLAR SÜPER LİG YARI FİNALİNDE NET GALİBİYET: 3-0!
 
