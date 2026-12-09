@@ -4,7 +4,6 @@ date: 2026-12-07T23:41:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-duyuru-kadin-voleybol-takimimizin-bas-antrenoru-emre-nur-ile-yapilan-g-e13d5d.jpg
 lig: kadinlar-1-ligi
 bolum: spor
-sabit: true
 ---
 İstanbul Büyükşehir Belediyespor, Başantrenör Emre Nur ile Yollarını Ayırdı
 
