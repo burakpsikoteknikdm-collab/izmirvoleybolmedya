@@ -4,7 +4,6 @@ date: 2026-12-05T23:49:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-05-karsiyaka-dan-altinordu-karsisinda-net-galibiyet-izmir-derbisini-3-0-k-029b34.jpg
 lig: kadinlar-1-ligi
 bolum: takimlar
-sabit: true
 ---
 KARŞIYAKA’DAN ALTINORDU KARŞISINDA NET GALİBİYET! İZMİR DERBİSİNİ 3-0 KAZANDI
 
