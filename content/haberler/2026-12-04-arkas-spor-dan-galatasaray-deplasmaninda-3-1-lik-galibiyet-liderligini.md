@@ -4,7 +4,6 @@ date: 2026-12-04T22:13:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-arkas-spor-dan-galatasaray-deplasmaninda-3-1-lik-galibiyet-liderligini-313cbc.jpg
 lig: erkekler-1-ligi
 bolum: takimlar
-sabit: true
 ---
 ARKAS SPOR’DAN GALATASARAY DEPLASMANINDA 3-1’LİK GALİBİYET! LİDERLİĞİNİ KORUDU
 
