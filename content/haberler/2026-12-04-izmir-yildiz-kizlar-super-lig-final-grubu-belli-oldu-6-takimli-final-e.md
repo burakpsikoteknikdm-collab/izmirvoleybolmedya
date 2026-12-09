@@ -3,7 +3,6 @@ title: "İzmir Yıldız Kızlar Süper Lig Final Grubu Belli Oldu! 6 Takımlı F
 date: 2026-12-04T13:37:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-04-izmir-yildiz-kizlar-super-lig-final-grubu-belli-oldu-6-takimli-final-e-d2828a.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Yıldız Kızlar Süper Lig Final Grubu Belli Oldu! 6 Takımlı Final Etabı 21 Aralık'ta Başlıyor
 
