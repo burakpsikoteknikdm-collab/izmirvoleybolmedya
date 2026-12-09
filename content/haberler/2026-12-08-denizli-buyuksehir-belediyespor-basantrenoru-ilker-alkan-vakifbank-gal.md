@@ -3,7 +3,6 @@ title: "Denizli Büyükşehir Belediyespor Başantrenörü İlker Alkan, VakıfB
 date: 2026-12-08T15:58:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-denizli-buyuksehir-belediyespor-basantrenoru-ilker-alkan-vakifbank-gal-137eb7.jpg
 lig: kadinlar-1-ligi
-sabit: true
 ---
 Denizli Büyükşehir Belediyespor Başantrenörü İlker Alkan, VakıfBank Galibiyetini Değerlendirdi
 
