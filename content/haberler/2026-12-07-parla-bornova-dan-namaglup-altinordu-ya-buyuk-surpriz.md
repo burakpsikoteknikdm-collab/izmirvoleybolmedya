@@ -3,7 +3,6 @@ title: "Parla Bornova’dan Namağlup Altınordu’ya Büyük Sürpriz!"
 date: 2026-12-07T23:08:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-parla-bornova-dan-namaglup-altinordu-ya-buyuk-surpriz-0b9af0.jpg
 bolum: altyapi
-sabit: true
 ---
 Parla Bornova’dan Namağlup Altınordu’ya Büyük Sürpriz!
 
