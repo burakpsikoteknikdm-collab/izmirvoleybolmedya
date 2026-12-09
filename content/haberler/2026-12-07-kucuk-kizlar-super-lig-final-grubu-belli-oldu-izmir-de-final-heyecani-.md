@@ -3,7 +3,6 @@ title: "Küçük Kızlar Süper Lig Final Grubu Belli Oldu! İzmir’de Final He
 date: 2026-12-07T13:46:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-07-kucuk-kizlar-super-lig-final-grubu-belli-oldu-izmir-de-final-heyecani--0c56ca.jpg
 bolum: altyapi
-sabit: true
 ---
 Küçük Kızlar Süper Lig Final Grubu Belli Oldu! İzmir’de Final Heyecanı Başlıyor
 
