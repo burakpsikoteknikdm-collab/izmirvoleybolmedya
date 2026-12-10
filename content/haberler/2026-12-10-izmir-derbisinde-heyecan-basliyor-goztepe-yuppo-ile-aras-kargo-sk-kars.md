@@ -33,9 +33,13 @@ Karşılaşmanın bilet satışına ilişkin duyuruda, biletlerin saat 19.25 iti
 MAÇ BİLGİLERİ
 
  ● Karşılaşma: Göztepe Yuppo – Aras Kargo SK
- ● Tarih: 13 Aralık 2026 Pazar
+ 
+● Tarih: 13 Aralık 2026 Pazar
+
  ● Saat: 17.30
+
  ● Salon: Alsancak Atatürk Voleybol Salonu
+
  ● Bilet: Biletinial
 
 HAYDİ İZMİR, SALONU DOLDURALIM!
