@@ -4,9 +4,9 @@ date: 2026-12-09T22:59:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-74f22d.jpg
 lig: efeler-ligi
 galeri:
-  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-5e48c7.jpg
-  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-40b0c3.jpg
-  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-dc1c51.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-1d16a1.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-d7ae6b.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-28bc27.jpg
 sabit: true
 ---
 Ziraat Bankkart, CEV Şampiyonlar Ligi'ne Galibiyetle Başladı!
