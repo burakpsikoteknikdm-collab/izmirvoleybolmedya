@@ -4,7 +4,6 @@ date: 2026-12-09T14:39:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-a-milli-kadin-voleybol-takimi-na-buyuk-odul-filenin-sultanlari-en-bege-df6a04.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 A Milli Kadın Voleybol Takımı’na Büyük Ödül! 
 
