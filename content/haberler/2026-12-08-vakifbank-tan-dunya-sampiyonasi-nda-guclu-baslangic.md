@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-vakifbank-tan-dunya-sampiyonasi-nda-guclu-baslangic-6e2095.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-vakifbank-tan-dunya-sampiyonasi-nda-guclu-baslangic-5f6d1f.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-vakifbank-tan-dunya-sampiyonasi-nda-guclu-baslangic-47b1fb.jpg
-sabit: true
 ---
 VakıfBank’tan Dünya Şampiyonası’nda Güçlü Başlangıç!
 
