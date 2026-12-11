@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-2026-2027-egitim-ogretim-yili-okul-sporlari-voleybol-gencler-a-erkek-m-9483c1.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-2026-2027-egitim-ogretim-yili-okul-sporlari-voleybol-gencler-a-erkek-m-4933fb.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-2026-2027-egitim-ogretim-yili-okul-sporlari-voleybol-gencler-a-erkek-m-8b469e.jpg
-sabit: true
 ---
 İzmir’i Grup Şampiyonalarında Temsil Edecek Okul Takımları Belli Oldu!
 
