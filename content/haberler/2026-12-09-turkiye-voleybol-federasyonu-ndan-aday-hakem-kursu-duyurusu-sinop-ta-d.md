@@ -3,7 +3,6 @@ title: "Türkiye Voleybol Federasyonu’ndan Aday Hakem Kursu Duyurusu: Sinop’
 date: 2026-12-09T13:49:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-turkiye-voleybol-federasyonu-ndan-aday-hakem-kursu-duyurusu-sinop-ta-d-c13d87.jpg
 bolum: spor
-sabit: true
 ---
 Türkiye Voleybol Federasyonu’ndan Aday Hakem Kursu Duyurusu: Sinop’ta Düzenlenecek
 
