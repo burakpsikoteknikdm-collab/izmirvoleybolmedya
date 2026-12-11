@@ -1,7 +1,7 @@
 ---
 title: "ARABICA COFFEE HOUSE KADINLAR 1. LİGİ 12. HAFTA MAÇ PROGRAMI AÇIKLANDI!   İZMİR TAKIMLARINI ZORLU KARŞILAŞMALAR BEKLİYOR"
 date: 2026-12-11T18:14:00.000+03:00
-image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-arabica-coffee-house-kadinlar-1-ligi-12-e24257.jpg
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-arabica-coffee-house-kadinlar-1-ligi-12-cf329c.jpg
 lig: kadinlar-1-ligi
 bolum: takimlar
 sabit: true
