@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-galatasaray-mades-mobilya-dan-avrupa-da-guclu-baslangic-e9501e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-galatasaray-mades-mobilya-dan-avrupa-da-guclu-baslangic-755ddd.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-galatasaray-mades-mobilya-dan-avrupa-da-guclu-baslangic-836733.jpg
-sabit: true
 ---
 Galatasaray Madeş Mobilya’dan Avrupa’da Güçlü Başlangıç!
 
