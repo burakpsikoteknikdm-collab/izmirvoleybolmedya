@@ -3,7 +3,6 @@ title: "Karşıyaka ile Göztepe B Arasındaki Yarı Final Mücadelesinde Kazana
 date: 2026-12-08T21:42:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-08-karsiyaka-ile-goztepe-b-arasindaki-yari-final-mucadelesinde-kazanan-be-2b9794.jpg
 bolum: altyapi
-sabit: true
 ---
 Karşıyaka ile Göztepe B Arasındaki Yarı Final Mücadelesinde Kazanan Belli Oldu!
 
