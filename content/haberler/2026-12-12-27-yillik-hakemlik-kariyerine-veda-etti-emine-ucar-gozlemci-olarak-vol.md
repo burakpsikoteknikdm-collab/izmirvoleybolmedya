@@ -9,7 +9,7 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-bir-dudukle-baslayan-yolculuk-bugun-son-dudukle-tamamlandi-ilimiz-hake-7d1588.jpg
 sabit: true
 ---
-27 YILLIK HAKEMLİK KARİYERİNE VEDA ETTİ! 
+EMİNE UÇAR  27 YILLIK HAKEMLİK KARİYERİNE VEDA ETTİ! 
 
 EMİNE UÇAR, GÖZLEMCİ OLARAK VOLEYBOLA HİZMET ETMEYE DEVAM EDECEK
 
