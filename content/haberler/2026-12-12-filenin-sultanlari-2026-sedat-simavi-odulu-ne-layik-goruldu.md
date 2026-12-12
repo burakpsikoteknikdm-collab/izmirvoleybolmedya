@@ -3,6 +3,7 @@ title: "FİLENİN SULTANLARI 2026 SEDAT SİMAVİ ÖDÜLÜ’NE LAYIK GÖRÜLDÜ!
 date: 2026-12-12T00:03:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-filenin-sultanlari-2026-sedat-simavi-odulu-ne-layik-goruldu-b55b88.jpg
 lig: sultanlar-ligi
+bolum: milli
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-filenin-sultanlari-2026-sedat-simavi-odulu-ne-layik-goruldu-4bd2c1.jpg
 sabit: true
