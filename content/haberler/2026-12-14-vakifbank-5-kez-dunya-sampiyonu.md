@@ -34,10 +34,15 @@ Final karşılaşmasının ardından düzenlenen törende turnuvanın en başar�
  ● En Değerli Oyuncu (MVP): Marina Markova
 
  ● En İyi Pasör: Cansu Özbay
+
  ● En İyi Pasör Çaprazı: Tijana Boskovic
+
  ● En İyi Smaçörler: Yaprak Erkek – Marina Markova
+
  ● En İyi Orta Oyuncular: Emily Maglio – Dana Rettke
+
  ● En İyi Libero: Marcelle Arruda
+
 VakıfBank'ın şampiyonluğunda önemli rol oynayan Marina Markova, turnuvanın En Değerli Oyuncusu (MVP) seçilerek bireysel başarısını da taçlandırdı.
 
 İşte Türkiye, İşte Türk Voleybolu!
