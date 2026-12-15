@@ -7,6 +7,7 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-cev-sampiyonlar-ligi-nde-cso-voluntari-2005-i-agirl-3b1078.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-cev-sampiyonlar-ligi-nde-cso-voluntari-2005-i-agirl-b46078.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-cev-sampiyonlar-ligi-nde-cso-voluntari-2005-i-agirl-939026.jpg
+sabit: true
 ---
 Galatasaray Daikin, CEV Şampiyonlar Ligi'nde CSO Voluntari 2005'i Ağırlıyor! Maç Saat Kaçta, Hangi Kanalda? 
 
