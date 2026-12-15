@@ -26,12 +26,18 @@ Temsilcimiz, aldığı bu galibiyetle grup aşamasına avantajlı bir başlangı
 Ziraat Bankkart'ın Kalan Maç Programı
 
 Temsilcimiz, grup aşamasında iki önemli karşılaşmaya daha çıkacak.
+
  ● 16 Aralık 2026 Çarşamba
+
  ● Saat 21.30: Aluron CMC Warta  Zawiercie – Ziraat Bankkart
- ● Yayın: HT Spor
- ● 17 Aralık 2026 Perşembe
- ● Saat 18.00: Ziraat Bankkart – Vista-Sanat Foolad Sirjan Iranian
- ● Yayın: HT Spor
+ 
+● Yayın: HT Spor
+ 
+● 17 Aralık 2026 Perşembe
+ 
+● Saat 18.00: Ziraat Bankkart – Vista-Sanat Foolad Sirjan Iranian
+ 
+● Yayın: HT Spor
 Yarı Final Yolunda Kritik Mücadeleler!
 
 2026 Erkekler FIVB Kulüpler Dünya Şampiyonası'nda grup karşılaşmalarının tamamlanmasının ardından puan cetvelinde ilk iki sırada yer alan takımlar yarı finale yükselecek.
