@@ -21,7 +21,7 @@ ARKAS SPOR, KAYSERİ DEPLASMANINDA
 
 İzmir temsilcisi Arkas Spor, zorlu deplasmanda sahaya galibiyet hedefiyle çıkacak. Ligde yoluna devam eden mavi-beyazlı ekip, Kayseri deplasmanından alacağı sonuçla puan mücadelesini sürdürmek istiyor.
 
-  13. HAFTA MAÇ PROGRAMI
+     13. HAFTA MAÇ PROGRAMI
 
  ● 18 Aralık 2026 Cuma
 
