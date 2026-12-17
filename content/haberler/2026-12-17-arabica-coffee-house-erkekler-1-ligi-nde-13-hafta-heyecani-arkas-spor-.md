@@ -17,11 +17,11 @@ ARKAS SPOR, KAYSERİ DEPLASMANINDA
 
 İzmir voleybolunun önemli temsilcilerinden Arkas Spor, Arabica Coffee House Erkekler 1. Ligi 13. hafta karşılaşmasında Melikgazi Belediye Spor'un konuğu olacak.
 
-20 Aralık 2026 Pazar günü oynanacak mücadele, saat 13.00'te Gevher Nesibe Spor Salonu'nda başlayacak.
+  20 Aralık 2026 Pazar günü oynanacak mücadele, saat 13.00'te Gevher Nesibe Spor Salonu'nda başlayacak.
 
 İzmir temsilcisi Arkas Spor, zorlu deplasmanda sahaya galibiyet hedefiyle çıkacak. Ligde yoluna devam eden mavi-beyazlı ekip, Kayseri deplasmanından alacağı sonuçla puan mücadelesini sürdürmek istiyor.
 
-13. HAFTA MAÇ PROGRAMI
+  13. HAFTA MAÇ PROGRAMI
 
  ● 18 Aralık 2026 Cuma
 
