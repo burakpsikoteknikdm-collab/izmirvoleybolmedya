@@ -6,7 +6,6 @@ lig: sultanlar-ligi
 bolum: milli
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-filenin-sultanlari-2026-sedat-simavi-odulu-ne-layik-goruldu-4bd2c1.jpg
-sabit: true
 ---
 FİLENİN SULTANLARI 2026 SEDAT SİMAVİ ÖDÜLÜ’NE LAYIK GÖRÜLDÜ!
 
