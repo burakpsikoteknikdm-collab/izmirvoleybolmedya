@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-sms-grup-efeler-ligi-10-5c8fb0.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-sms-grup-efeler-ligi-10-32245b.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-sms-grup-efeler-ligi-10-54c5ab.jpg
-sabit: true
 ---
 SMS Grup Efeler Ligi 10. Hafta Sonuçları: 
 
