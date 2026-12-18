@@ -4,7 +4,6 @@ date: 2026-12-16T14:04:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-milli-voleybolcu-gizem-orge-ye-kiz-cocuklarina-ilham-veren-kadin-sporc-ac456d.jpg
 lig: sultanlar-ligi
 bolum: milli
-sabit: true
 ---
 MİLLİ VOLEYBOLCU GİZEM ÖRGE’YE “KIZ ÇOCUKLARINA İLHAM VEREN KADIN SPORCU” ÖDÜLÜ
 
