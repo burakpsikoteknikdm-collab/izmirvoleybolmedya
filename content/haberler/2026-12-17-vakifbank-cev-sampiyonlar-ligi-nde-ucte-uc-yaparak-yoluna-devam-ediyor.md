@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-vakifbank-cev-sampiyonlar-ligi-nde-ucte-uc-yaparak-yoluna-devam-ediyor-a5a700.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-vakifbank-cev-sampiyonlar-ligi-nde-ucte-uc-yaparak-yoluna-devam-ediyor-330549.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-vakifbank-cev-sampiyonlar-ligi-nde-ucte-uc-yaparak-yoluna-devam-ediyor-41602b.jpg
-sabit: true
 ---
 VAKIFBANK, CEV ŞAMPİYONLAR LİGİ'NDE ÜÇTE ÜÇ YAPARAK YOLUNA DEVAM EDİYOR!
 
