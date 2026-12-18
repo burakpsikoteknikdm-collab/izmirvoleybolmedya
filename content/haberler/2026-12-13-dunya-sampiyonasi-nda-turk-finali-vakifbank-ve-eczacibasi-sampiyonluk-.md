@@ -4,7 +4,6 @@ date: 2026-12-13T08:55:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-dunya-sampiyonasi-nda-turk-finali-vakifbank-ve-eczacibasi-sampiyonluk--adcb5b.jpg
 lig: sultanlar-ligi
 bolum: spor
-sabit: true
 ---
 DÜNYA ŞAMPİYONASI'NDA TÜRK FİNALİ! VakıfBank ve Eczacıbaşı Şampiyonluk İçin Karşılaşacak!
 
