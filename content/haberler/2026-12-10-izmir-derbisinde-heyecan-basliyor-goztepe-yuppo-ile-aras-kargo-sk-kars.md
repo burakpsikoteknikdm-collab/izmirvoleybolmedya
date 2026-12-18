@@ -4,7 +4,6 @@ date: 2026-12-10T10:26:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-izmir-derbisinde-heyecan-basliyor-goztepe-yuppo-ile-aras-kargo-sk-kars-79ac9b.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 İzmir Derbisinde Heyecan Başlıyor! Göztepe Yuppo ile Aras Kargo SK Karşı Karşıya
 
