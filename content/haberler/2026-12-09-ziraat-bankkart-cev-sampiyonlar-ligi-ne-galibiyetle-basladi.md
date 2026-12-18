@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-1d16a1.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-d7ae6b.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-ziraat-bankkart-cev-sampiyonlar-ligi-ne-galibiyetle-basladi-28bc27.jpg
-sabit: true
 ---
 Ziraat Bankkart, CEV Şampiyonlar Ligi'ne Galibiyetle Başladı!
 
