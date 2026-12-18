@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nynsdp55wjh70epc7c8ngf-22d4b5.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nynshpj12rg889s0nj5xxs-6d6a8b.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nynsg3a6zxvfpqxby51kg1-1000a4.jpg
-sabit: true
 ---
 Eczacıbaşı Peron İstanbul Dünya Şampiyonası'nda Finalde!
 
