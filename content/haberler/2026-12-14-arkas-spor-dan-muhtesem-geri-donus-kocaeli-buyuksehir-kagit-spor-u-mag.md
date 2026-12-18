@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-arkas-spor-dan-muhtesem-geri-donus-kocaeli-buyuksehir-kagit-spor-u-mag-ac20af.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-arkas-spor-dan-muhtesem-geri-donus-kocaeli-buyuksehir-kagit-spor-u-mag-2e312a.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-arkas-spor-dan-muhtesem-geri-donus-kocaeli-buyuksehir-kagit-spor-u-mag-aff24f.jpg
-sabit: true
 ---
 Arkas Spor'dan Muhteşem Geri Dönüş! Kocaeli Büyükşehir Kağıt Spor'u Mağlup Etti, 11'de 11 Yaptı 
 
