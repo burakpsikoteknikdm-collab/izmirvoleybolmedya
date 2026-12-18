@@ -5,7 +5,6 @@ image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorsell
 lig: efeler-ligi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-fenerbahce-medicana-nin-cev-challenge-kupasi-nda-tur-umudu-rovansa-kal-90e7c1.jpg
-sabit: true
 ---
 Fenerbahçe Medicana'nın CEV Challenge Kupası'nda Tur Umudu Rövanşa Kaldı!
 
