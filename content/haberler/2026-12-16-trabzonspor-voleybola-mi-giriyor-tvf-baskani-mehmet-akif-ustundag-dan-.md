@@ -3,7 +3,6 @@ title: "Trabzonspor Voleybola mı Giriyor?   TVF Başkanı Mehmet Akif Üstünda
 date: 2026-12-16T09:45:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-trabzonspor-voleybola-mi-giriyor-tvf-baskani-mehmet-akif-ustundag-dan--4aa68d.jpg
 lig: sultanlar-ligi
-sabit: true
 ---
 Trabzonspor Voleybola mı Giriyor? TVF Başkanı Mehmet Akif Üstündağ'dan Yeni Sezon Müjdesi!
 
