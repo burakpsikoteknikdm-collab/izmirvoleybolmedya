@@ -3,7 +3,6 @@ title: "ATAMAN GÜNEYLİGİL’DEN ECZACIBAŞI II MAÇI SONRASI AÇIKLAMALAR:   
 date: 2026-12-12T18:11:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-ataman-guneyligil-den-eczacibasi-ii-maci-sonrasi-aciklamalar-servisimi-b542a8.jpg
 lig: kadinlar-1-ligi
-sabit: true
 ---
 ATAMAN GÜNEYLİGİL’DEN ECZACIBAŞI II MAÇI SONRASI AÇIKLAMALAR:
 
