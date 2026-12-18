@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-ziraat-bankkart-fivb-kulupler-dunya-sampiyonasi-na-veda-etti-da43a5.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-ziraat-bankkart-fivb-kulupler-dunya-sampiyonasi-na-veda-etti-ef9d3f.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-ziraat-bankkart-fivb-kulupler-dunya-sampiyonasi-na-veda-etti-524074.jpg
-sabit: true
 ---
 ZİRAAT BANKKART, FIVB KULÜPLER DÜNYA ŞAMPİYONASI'NA VEDA ETTİ
 
