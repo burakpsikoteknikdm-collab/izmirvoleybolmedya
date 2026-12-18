@@ -3,7 +3,6 @@ title: "İzmir DSİ – Karşıyaka Genç Kızlar Süper Lig Yarı Final Maçı 
 date: 2026-12-13T23:09:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-izmir-dsi-karsiyaka-genc-kizlar-super-lig-yari-final-maci-canli-yayind-0d1150.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir DSİ – Karşıyaka Genç Kızlar Süper Lig Yarı Final Maçı Canlı Yayında!
 
