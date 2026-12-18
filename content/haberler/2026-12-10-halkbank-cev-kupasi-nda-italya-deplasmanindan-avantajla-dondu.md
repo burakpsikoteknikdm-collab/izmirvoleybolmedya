@@ -5,7 +5,6 @@ image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorsell
 lig: efeler-ligi
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-halkbank-cev-kupasi-nda-italya-deplasmanindan-avantajla-dondu-c4c6fd.jpg
-sabit: true
 ---
 Halkbank, CEV Kupası'nda İtalya Deplasmanından Avantajla Döndü!
 
