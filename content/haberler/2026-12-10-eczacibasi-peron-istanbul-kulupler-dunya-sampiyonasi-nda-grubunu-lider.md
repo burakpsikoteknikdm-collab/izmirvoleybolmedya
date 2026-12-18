@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-grubunu-lider-ed5858.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-grubunu-lider-02be85.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-grubunu-lider-bd8155.jpg
-sabit: true
 ---
 Eczacıbaşı Peron İstanbul, Kulüpler Dünya Şampiyonası’nda Grubunu Lider Tamamladı
 
