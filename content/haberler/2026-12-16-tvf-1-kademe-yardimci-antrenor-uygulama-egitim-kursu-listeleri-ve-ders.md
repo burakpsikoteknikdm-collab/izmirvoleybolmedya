@@ -3,7 +3,6 @@ title: "TVF 1. KADEME YARDIMCI ANTRENÖR UYGULAMA EĞİTİM KURSU LİSTELERİ VE
 date: 2026-12-16T14:52:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-file-00000000b8648210bab113a5122586b6-66ff49.jpg
 bolum: spor
-sabit: true
 ---
 TVF 1. KADEME YARDIMCI ANTRENÖR UYGULAMA EĞİTİM KURSU LİSTELERİ VE DERS PROGRAMI AÇIKLANDI
 
