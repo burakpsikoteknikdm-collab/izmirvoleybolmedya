@@ -7,7 +7,6 @@ bolum: spor
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-ziraat-bankkart-fivb-kulupler-dunya-sampiyonasi-nda-ikinci-macinda-mag-714a1e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-ziraat-bankkart-fivb-kulupler-dunya-sampiyonasi-nda-ikinci-macinda-mag-f8b78d.jpg
-sabit: true
 ---
 ZİRAAT BANKKART, FIVB KULÜPLER DÜNYA ŞAMPİYONASI'NDA İKİNCİ MAÇINDA MAĞLUP OLDU
 
