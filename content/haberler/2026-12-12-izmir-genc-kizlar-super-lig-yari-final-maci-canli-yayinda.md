@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Yarı Final Maçı Canlı Yayında!"
 date: 2026-12-12T22:50:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-izmir-genc-kizlar-super-lig-yari-final-maci-canli-yayinda-1a7732.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Yarı Final Maçı Canlı Yayında! 
 
