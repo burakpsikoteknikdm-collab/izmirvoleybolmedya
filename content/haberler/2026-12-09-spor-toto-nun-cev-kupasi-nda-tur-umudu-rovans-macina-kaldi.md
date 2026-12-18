@@ -3,7 +3,6 @@ title: "Spor Toto'nun CEV Kupası'nda Tur Umudu Rövanş Maçına Kaldı!"
 date: 2026-12-09T23:26:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-spor-toto-nun-cev-kupasi-nda-tur-umudu-rovans-macina-kaldi-905af2.jpg
 lig: efeler-ligi
-sabit: true
 ---
 Spor Toto'nun CEV Kupası'nda Tur Umudu Rövanş Maçına Kaldı!
 
