@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-sampiyonlar-ligi-nde-3-te-3-yapti-ef5261.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-sampiyonlar-ligi-nde-3-te-3-yapti-dd7a91.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-galatasaray-daikin-sampiyonlar-ligi-nde-3-te-3-yapti-48bbcb.jpg
-sabit: true
 ---
 Galatasaray Daikin Şampiyonlar Ligi'nde 3'te 3 Yaptı! 
 
