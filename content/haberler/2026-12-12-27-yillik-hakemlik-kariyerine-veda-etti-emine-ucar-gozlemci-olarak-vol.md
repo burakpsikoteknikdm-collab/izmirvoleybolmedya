@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-bir-dudukle-baslayan-yolculuk-bugun-son-dudukle-tamamlandi-ilimiz-hake-68fa30.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-bir-dudukle-baslayan-yolculuk-bugun-son-dudukle-tamamlandi-ilimiz-hake-406d9b.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-bir-dudukle-baslayan-yolculuk-bugun-son-dudukle-tamamlandi-ilimiz-hake-7d1588.jpg
-sabit: true
 ---
 EMİNE UÇAR  27 YILLIK HAKEMLİK KARİYERİNE VEDA ETTİ! 
 
