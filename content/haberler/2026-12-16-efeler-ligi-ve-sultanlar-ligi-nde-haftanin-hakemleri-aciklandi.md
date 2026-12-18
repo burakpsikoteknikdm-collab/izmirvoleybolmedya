@@ -4,7 +4,6 @@ date: 2026-12-16T13:04:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-efeler-ligi-ve-sultanlar-ligi-nde-haftanin-hakemleri-aciklandi-4c9617.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 Efeler Ligi ve Sultanlar Ligi'nde Haftanın Hakemleri Açıklandı! 
 
