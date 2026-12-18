@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-vodafone-sultanlar-ligi-13-a1eefb.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-vodafone-sultanlar-ligi-13-5d0453.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-vodafone-sultanlar-ligi-13-9a95a5.jpg
-sabit: true
 ---
 Vodafone Sultanlar Ligi 13. Hafta Maç Sonuçları: 
 
