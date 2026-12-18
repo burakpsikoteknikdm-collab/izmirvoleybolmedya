@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-arabica-coffee-house-erkekler-1-ligi-nde-12-4e1ad2.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-arabica-coffee-house-erkekler-1-ligi-nde-12-9131d1.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-arabica-coffee-house-erkekler-1-ligi-nde-12-3405a7.jpg
-sabit: true
 ---
 Arabica Coffee House Erkekler 1. Ligi'nde 12. Hafta Sona Erdi! Arkas Spor'dan İzmir'de Kritik Galibiyet
 
