@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Yarı Finalinde Göztepe B ile Parla Bor
 date: 2026-12-13T16:51:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-izmir-genc-kizlar-super-lig-yari-finalinde-goztepe-b-ile-parla-bornova-0ff51d.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Yarı Finalinde Göztepe B ile Parla Bornova Karşı Karşıya Geldi
 
