@@ -4,7 +4,6 @@ date: 2026-12-14T00:26:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-aras-kargo-macinin-ardindan-degerlendirme-bu-mucadele-bizim-icin-guzel-978591.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 Aras Kargo Maçının Ardından Değerlendirme: “Bu Mücadele Bizim İçin Güzel Bir Deneyim Oldu”
 
