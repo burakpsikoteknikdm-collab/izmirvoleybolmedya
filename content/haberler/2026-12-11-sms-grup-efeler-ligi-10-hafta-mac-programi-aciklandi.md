@@ -4,7 +4,6 @@ date: 2026-12-11T17:25:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-sms-grup-efeler-ligi-10-4ef5ee.jpg
 lig: efeler-ligi
 bolum: takimlar
-sabit: true
 ---
 SMS GRUP EFELER LİGİ 10. HAFTA MAÇ PROGRAMI AÇIKLANDI! 
 
