@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig'de Liderlik Maçı!   Rota Koleji ile G�
 date: 2026-12-15T19:29:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-izmir-genc-kizlar-super-lig-de-liderlik-maci-rota-koleji-ile-goztepe-a-18e157.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig'de Liderlik Maçı! 
 
