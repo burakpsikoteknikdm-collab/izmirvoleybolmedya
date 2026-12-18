@@ -7,7 +7,6 @@ bolum: milli
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9k12f9kyn6xahvsnzt35vxe-c2725e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9k12fbk4q2y91jvzh21cv8h-6bfe59.jpg
-sabit: true
 ---
 A  ERKEK VOLEYBOL TAKIMI BAŞANTRENÖRÜ SLOBODAN KOVAČ’A TURKUAZ KART TAKDİM EDİLDİ!
 
