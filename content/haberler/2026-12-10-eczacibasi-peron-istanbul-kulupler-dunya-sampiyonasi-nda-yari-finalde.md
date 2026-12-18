@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-yari-finalde-ba1dbc.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-yari-finalde-7eee55.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-10-eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-yari-finalde-3bee3c.jpg
-sabit: true
 ---
 Eczacıbaşı Peron İstanbul, Kulüpler Dünya Şampiyonası'nda Yarı Finalde!
 
