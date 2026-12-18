@@ -3,7 +3,6 @@ title: "İZMİR GENÇ KIZLAR SÜPER LİG A GRUBU'NDA FİNAL GRUBU HEYECANI!   SO
 date: 2026-12-16T23:06:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-izmir-genc-kizlar-super-lig-a-grubu-nda-final-grubu-heyecani-son-iki-t-47d65f.jpg
 bolum: altyapi
-sabit: true
 ---
 İZMİR GENÇ KIZLAR SÜPER LİG A GRUBU'NDA FİNAL GRUBU HEYECANI! 
 
