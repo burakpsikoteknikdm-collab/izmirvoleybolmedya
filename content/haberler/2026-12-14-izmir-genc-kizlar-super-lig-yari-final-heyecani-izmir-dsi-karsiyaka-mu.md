@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Yarı Final Heyecanı İzmir DSİ – Ka
 date: 2026-12-14T22:29:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-izmir-genc-kizlar-super-lig-yari-final-heyecani-izmir-dsi-karsiyaka-mu-4617b3.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Yarı Final Heyecanı İzmir DSİ – Karşıyaka Mücadelesiyle Yaşandı
 
