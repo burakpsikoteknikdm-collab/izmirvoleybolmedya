@@ -4,7 +4,6 @@ date: 2026-12-11T17:51:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-arabica-coffee-house-erkekler-1-ligi-12-12e4f6.jpg
 lig: erkekler-1-ligi
 bolum: takimlar
-sabit: true
 ---
 ARABICA COFFEE HOUSE ERKEKLER 1. LİGİ 12. HAFTA MAÇ PROGRAMI AÇIKLANDI! 
 
