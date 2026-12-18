@@ -3,7 +3,6 @@ title: "GÖZTEPE GENÇ KIZLAR SÜPER LİG YARI FİNAL B GRUBUNU LİDER TAMAMLADI
 date: 2026-12-16T22:30:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-16-goztepe-genc-kizlar-super-lig-yari-final-b-grubunu-lider-tamamladi-a12a78.jpg
 bolum: altyapi
-sabit: true
 ---
 GÖZTEPE GENÇ KIZLAR SÜPER LİG YARI FİNAL B GRUBUNU LİDER TAMAMLADI!
 
