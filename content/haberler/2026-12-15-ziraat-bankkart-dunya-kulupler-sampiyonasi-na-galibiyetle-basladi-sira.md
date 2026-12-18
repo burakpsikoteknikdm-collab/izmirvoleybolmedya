@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-ziraat-bankkart-dunya-kulupler-sampiyonasi-na-galibiyetle-basladi-sira-cbe4e3.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-ziraat-bankkart-dunya-kulupler-sampiyonasi-na-galibiyetle-basladi-sira-72521c.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-15-ziraat-bankkart-dunya-kulupler-sampiyonasi-na-galibiyetle-basladi-sira-bfd8bd.jpg
-sabit: true
 ---
 Ziraat Bankkart Dünya Kulüpler Şampiyonası'na Galibiyetle Başladı! Sıradaki Rakip Polonya Temsilcisi
 
