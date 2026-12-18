@@ -4,7 +4,6 @@ date: 2026-12-09T16:03:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-09-tvf-plaj-voleybolu-altyapi-milli-takim-sporcu-taramasi-yapacak-2030-ge-85c0d9.jpg
 lig: efeler-ligi
 bolum: altyapi
-sabit: true
 ---
 TVF Plaj Voleybolu Altyapı Milli Takım Sporcu Taraması Yapacak! 2030 Gençlik Olimpiyatları Hedefleniyor
 
