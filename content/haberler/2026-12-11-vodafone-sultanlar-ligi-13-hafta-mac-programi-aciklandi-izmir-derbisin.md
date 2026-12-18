@@ -4,7 +4,6 @@ date: 2026-12-11T22:28:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-11-vodafone-sultanlar-ligi-13-4b087c.jpg
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 VODAFONE SULTANLAR LİGİ 13. HAFTA MAÇ PROGRAMI AÇIKLANDI! 
 
