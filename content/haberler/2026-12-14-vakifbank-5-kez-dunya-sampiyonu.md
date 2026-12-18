@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-vakifbank-5-e220ff.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-vakifbank-5-b7fbd8.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-14-vakifbank-5-ac6d49.jpg
-sabit: true
 ---
 VakıfBank 5. Kez Dünya Şampiyonu! 
 
