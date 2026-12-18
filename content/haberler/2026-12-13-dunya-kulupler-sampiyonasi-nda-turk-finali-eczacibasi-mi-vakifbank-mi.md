@@ -4,7 +4,6 @@ date: 2026-12-13T17:36:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-13-dunya-kulupler-sampiyonasi-nda-turk-finali-18f522.jpg
 lig: sultanlar-ligi
 bolum: spor
-sabit: true
 ---
 DÜNYA KULÜPLER ŞAMPİYONASI'NDA TÜRK FİNALİ! 
 
