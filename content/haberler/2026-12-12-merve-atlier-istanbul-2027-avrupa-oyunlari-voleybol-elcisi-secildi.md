@@ -4,7 +4,6 @@ date: 2026-12-12T15:01:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-merve-atlier-istanbul-2027-avrupa-oyunlari-voleybol-elcisi-secildi-0834d3.jpg
 lig: sultanlar-ligi
 bolum: milli
-sabit: true
 ---
 MERVE ATLİER, İSTANBUL 2027 AVRUPA OYUNLARI VOLEYBOL ELÇİSİ SEÇİLDİ!
 
