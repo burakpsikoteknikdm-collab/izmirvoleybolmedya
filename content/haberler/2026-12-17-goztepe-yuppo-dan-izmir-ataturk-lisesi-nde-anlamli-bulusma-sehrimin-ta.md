@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-sehrimin-takimi-projesi-kapsaminda-izmir-in-koklu-egitim-kurumlarindan-d15e6d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-sehrimin-takimi-projesi-kapsaminda-izmir-in-koklu-egitim-kurumlarindan-8fa0fa.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-sehrimin-takimi-projesi-kapsaminda-izmir-in-koklu-egitim-kurumlarindan-be896c.jpg
-sabit: true
 ---
 GÖZTEPE YUPPO'DAN İZMİR ATATÜRK LİSESİ'NDE ANLAMLI BULUŞMA! 
 
