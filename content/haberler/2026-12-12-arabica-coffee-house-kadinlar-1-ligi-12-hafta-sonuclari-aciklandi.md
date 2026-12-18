@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nsd3vcv8vg1w1jn982r1m6-0468a3.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nsd3y1bqy2atre83pd6x9a-562361.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-12-01m9nsd3p8wghey2hswhsw3jz1-180452.jpg
-sabit: true
 ---
 ARABICA COFFEE HOUSE KADINLAR 1. LİGİ 12. HAFTA SONUÇLARI AÇIKLANDI! 
 
