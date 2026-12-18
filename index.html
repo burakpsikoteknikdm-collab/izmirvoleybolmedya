@@ -987,7 +987,10 @@ icerikOku('reklam.json').then(j => {
   const r = { ...REKLAM_VARSAYILAN, ...(j || {}) };
   const satirlar = String(r.metin || '').split(/\n+/).map(s => s.trim()).filter(Boolean);
   reklamAktif = r.aktif !== false && satirlar.length > 0;
-  kayanDoldur($('#reklamIcerik'), satirlar.map(s => seritOgesi(s, guvenliLink(r.link))));
+  // YouTube üyelik çağrısı içeren satır reklam e-postasına değil, kanalın üyelik sayfasına gider
+  const UYELIK_LINK = 'https://www.youtube.com/@izmirvoleybolmedya/join';
+  const uyelikSatiri = s => /you\s*tube|üye/i.test(s);
+  kayanDoldur($('#reklamIcerik'), satirlar.map(s => seritOgesi(s, uyelikSatiri(s) ? UYELIK_LINK : guvenliLink(r.link))));
   anaDuzen();
 });
 
