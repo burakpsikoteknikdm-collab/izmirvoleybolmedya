@@ -4,7 +4,6 @@ date: 2026-12-17T12:14:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-arabica-coffee-house-erkekler-1-ligi-nde-13-430fe7.jpg
 lig: erkekler-1-ligi
 bolum: takimlar
-sabit: true
 ---
 ARABICA COFFEE HOUSE ERKEKLER 1. LİGİ'NDE 13. HAFTA HEYECANI! ARKAS SPOR DEPLASMANDA SAHNE ALIYOR
 
