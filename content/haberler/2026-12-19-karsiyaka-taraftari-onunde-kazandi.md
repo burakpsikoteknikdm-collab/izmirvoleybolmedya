@@ -26,6 +26,7 @@ Dördüncü sette de oyun üstünlüğünü bırakmayan Karşıyaka, rakibine fa
 MAÇIN SKORU
 
 KARŞIYAKA 3-1 YEŞİLYURT
+
 Setler: 25-16, 23-25, 25-18, 25-17
 
 Salon: Mustafa Kemal Atatürk Karşıyaka Spor Salonu
