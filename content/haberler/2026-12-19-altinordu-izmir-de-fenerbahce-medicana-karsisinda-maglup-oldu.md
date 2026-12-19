@@ -13,7 +13,7 @@ sabit: true
 Altınordu, İzmir'de Fenerbahçe Medicana Karşısında Mağlup Oldu
 
 
-Arabica Coffee House Kadınlar 1. Ligi A Grubu'nda mücadele eden İzmir temsilcisi Altınordu, 13. hafta karşılaşmasında sahasında Fenerbahçe Medicana'yı konuk etti. İzmir Atatürk Voleybol Spor Kompleksi'nde oynanan mücadelede konuk ekip sahadan 3-0 galibiyetle ayrıldı.
+Arabica Coffee House Kadınlar 1. Ligi A Grubu'nda mücadele eden İzmir temsilcisi Altınordu, 13. hafta karşılaşmasında sahasında Fenerbahçe Medicana'yı konuk etti. İzmir Atatürk Voleybol Salonun da oynanan mücadelede konuk ekip sahadan 3-0 galibiyetle ayrıldı.
 
 Arabica Coffee House Kadınlar 1. Ligi'nde 13. hafta heyecanı devam ederken Altınordu, kendi sahasında Fenerbahçe Medicana ile karşı karşıya geldi.
 
