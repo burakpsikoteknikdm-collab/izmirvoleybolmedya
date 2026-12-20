@@ -5,39 +5,51 @@ image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorsell
 bolum: altyapi
 sabit: true
 ---
-İZMİR DERBİSİNDE GÖZTEPE, ALFA BETA KARŞISINDA GALİBİYETE ULAŞTI
+İZMİR DERBİSİNDE GÖZTEPE, ALFA BETA KARŞISINDA GALİBİYETE ULAŞTI 
 
 
-İzmir Voleybol Altyapı | Midi Kızlar Süper Lig Final Grubu
+ Canlı Yayın İzmir Voleybol Medya’da
+
+İZMİR VOLEYBOL ALTYAPI HABERLERİ | MİDİ KIZLAR SÜPER LİG FİNAL GRUBU
+
 İzmir Voleybol Altyapılar Midi Kızlar Süper Lig Final Grubu'nda bugün oynanan İzmir derbisinde Göztepe ile Alfa Beta karşı karşıya geldi.
 
-Aynı puana sahip iki takımın mücadelesi büyük heyecana sahne oldu. Karşılaşmada etkili bir performans ortaya koyan Göztepe, Alfa Beta'yı 3-0 mağlup ederek önemli bir galibiyete imza attı.
+Aynı puana sahip iki takımın mücadelesinde gülen taraf Göztepe oldu. Sarı-kırmızılı ekip, Alfa Beta'yı 3-0 mağlup ederek final grubunda önemli bir galibiyet elde etti.
 
-Mücadeleye iyi başlayan Göztepe, ilk seti 25-21 kazanarak karşılaşmada öne geçti. İkinci sette üstünlüğünü daha da artıran sarı-kırmızılı ekip, bu seti 25-15 kazandı. Üçüncü sette de oyun kontrolünü bırakmayan Göztepe, 25-19'luk set sonucuyla İzmir derbisini 3-0 kazandı.
+Karşılaşmanın ilk setini 25-21 kazanan Göztepe, ikinci sette de üstün oyununu sürdürerek 25-15'lik sonuçla durumu 2-0'a getirdi. 
+
+Üçüncü sette de rakibine fırsat vermeyen Göztepe, 25-19 kazanarak İzmir derbisini 3-0 tamamladı.
 
 İLK MAÇIN RÖVANŞINI GÖZTEPE ALDI
 
-İki takım arasında oynanan ilk karşılaşmada Alfa Beta, Göztepe'yi 3-2 mağlup etmişti. Final Grubu'ndaki ikinci buluşmada rakibine bu kez set vermeyen Göztepe, 3-0'lık galibiyetle ilk maçın rövanşını almış oldu.
-
-Bu sonuçla Göztepe, Midi Kızlar Süper Lig Final Grubu'nda önemli bir galibiyet elde ederek mücadelesini sürdürdü.
+İki takım arasında oynanan ilk karşılaşmada Alfa Beta, Göztepe'yi 3-2 mağlup etmişti. İkinci karşılaşmada ise Göztepe rakibine bu kez set şansı tanımadı ve sahadan 3-0'lık galibiyetle ayrılarak ilk maçın rövanşını aldı.
 
 MAÇ SONUCU
 
 Göztepe 3-0 Alfa Beta
+Setler: • 1. Set: 25-21 • 2. Set: 25-15 • 3. Set: 25-19
 
-SET SONUÇLARI
-Set: 25-21
-Set: 25-15
-Set: 25-19
+MAÇIN CANLI YAYINI İZMİR VOLEYBOL MEDYA YOUTUBE KANALIMIZDA!
 
-İzmir voleybol altyapı haberleri, Midi Kızlar Süper Lig karşılaşmaları, voleybol maç sonuçları ve İzmir takımlarının başarıları için bizi takip edin.
+Göztepe – Alfa Beta İzmir derbisinin heyecanını canlı yayınla voleybolseverlerle buluşturduk.
 
-İzmir’in Yükselen Yıldızı
+İzmir Voleybol Medya Zafer Elli YouTube kanalımız üzerinden altyapı voleybol karşılaşmalarını canlı izleyebilir, canlı yayınlarımızı takip edebilir ve daha önce yayınlanan maç videolarını dilediğiniz zaman izleyebilirsiniz.
 
-İzmir Voleybol Medya Grubu – Zafer Elli
+İzmir voleybol altyapılarında oynanan karşılaşmaları, genç sporcuların mücadelesini ve önemli maçları kaçırmamak için YouTube kanalımıza abone olmayı unutmayın!
+
+CANLI YAYININ ADRESİ:
+
+ İzmir Voleybol Medya Zafer Elli YouTube Kanalı
+
+İZMİR VOLEYBOL HABERLERİ VE CANLI YAYINLAR
+
+İzmir'in voleybol gündemi, altyapı karşılaşmaları, Midi Kızlar Süper Lig haberleri, maç sonuçları ve canlı yayınlar için:
 
 🌐 www.izmirvoleybolmedya.com
 
+YouTube: İzmir Voleybol Medya Zafer Elli
+
 Instagram: @izmirvoleybolmedya
 
-İzmir Voleybol Medya Zafer Elli
+İzmir’in Yükselen Yıldızı
+ İzmir  Voleybol Medya Grubu – Zafer Elli
