@@ -4,7 +4,6 @@ date: 2026-12-18T15:54:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-uzman-posta-kadinlar-2-ligi-nde-15-a65070.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Kadınlar 2. Ligi'nde 15. Hafta Heyecanı Başlıyor! İzmir Takımlarının Maç Programı Belli Oldu
 
