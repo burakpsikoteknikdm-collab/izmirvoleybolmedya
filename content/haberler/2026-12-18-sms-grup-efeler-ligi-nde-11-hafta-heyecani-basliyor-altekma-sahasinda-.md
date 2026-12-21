@@ -4,7 +4,6 @@ date: 2026-12-18T19:44:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-sms-grup-efeler-ligi-nde-11-a7d5cb.jpg
 lig: efeler-ligi
 bolum: takimlar
-sabit: true
 ---
 SMS Grup Efeler Ligi'nde 11. Hafta Heyecanı Başlıyor!
 
