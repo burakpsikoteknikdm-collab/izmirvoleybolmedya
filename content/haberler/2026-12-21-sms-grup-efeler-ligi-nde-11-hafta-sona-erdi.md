@@ -7,6 +7,7 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-sms-grup-efeler-ligi-nde-11-922500.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-sms-grup-efeler-ligi-nde-11-ec0b3b.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-sms-grup-efeler-ligi-nde-11-c31974.jpg
 sabit: true
 ---
 SMS GRUP EFELER LİGİ'NDE 11. HAFTA SONA ERDİ! 
