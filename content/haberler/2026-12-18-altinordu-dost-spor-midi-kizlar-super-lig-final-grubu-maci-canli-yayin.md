@@ -3,7 +3,6 @@ title: "Altınordu – Dost Spor Midi Kızlar Süper Lig Final Grubu Maçı Canl
 date: 2026-12-18T23:35:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-altinordu-dost-spor-midi-kizlar-super-lig-final-grubu-maci-canli-yayin-c19329.jpg
 bolum: altyapi
-sabit: true
 ---
 Altınordu – Dost Spor Midi Kızlar Süper Lig Final Grubu Maçı Canlı Yayında!
 
