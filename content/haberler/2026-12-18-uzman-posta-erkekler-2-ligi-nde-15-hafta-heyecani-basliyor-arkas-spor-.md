@@ -4,7 +4,6 @@ date: 2026-12-18T16:22:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-uzman-posta-erkekler-2-ligi-nde-15-415710.jpg
 lig: erkekler-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Erkekler 2. Ligi'nde 15. Hafta Heyecanı Başlıyor! Arkas Spor Sahasında Mücadele Edecek
 
