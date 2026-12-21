@@ -1,6 +1,10 @@
 ---
 title: "VOLEYBOL DÜNYASINDA ACI KAYIP | BAŞIMIZ SAĞ OLSUN"
 date: 2026-12-21T15:05:00.000+03:00
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-voleybol-dunyasinda-aci-kayip-basimiz-sag-olsun-a212c2.jpg
+lig: sultanlar-ligi
+bolum: spor
+sabit: true
 ---
 VOLEYBOL DÜNYASINDA ACI KAYIP | BAŞIMIZ SAĞ OLSUN
 
