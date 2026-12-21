@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-altinordu-izmir-de-fenerbahce-medicana-karsisinda-maglup-oldu-6588ec.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-altinordu-izmir-de-fenerbahce-medicana-karsisinda-maglup-oldu-d72c1e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-altinordu-izmir-de-fenerbahce-medicana-karsisinda-maglup-oldu-f07557.jpg
-sabit: true
 ---
 Altınordu, İzmir'de Fenerbahçe Medicana Karşısında Mağlup Oldu
 
