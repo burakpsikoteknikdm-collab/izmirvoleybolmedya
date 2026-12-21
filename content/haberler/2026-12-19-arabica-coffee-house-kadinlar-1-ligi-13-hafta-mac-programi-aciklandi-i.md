@@ -4,7 +4,6 @@ date: 2026-12-19T00:00:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-arabica-coffee-house-kadinlar-1-ligi-13-ac502c.jpg
 lig: kadinlar-1-ligi
 bolum: takimlar
-sabit: true
 ---
 Arabica Coffee House Kadınlar 1. Ligi 13. Hafta Maç Programı Açıklandı! 
 
