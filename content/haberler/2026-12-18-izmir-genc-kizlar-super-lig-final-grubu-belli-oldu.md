@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Final Grubu Belli Oldu!"
 date: 2026-12-18T14:23:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-izmir-genc-kizlar-super-lig-final-grubu-belli-oldu-da4e83.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Final Grubu Belli Oldu! 
 
