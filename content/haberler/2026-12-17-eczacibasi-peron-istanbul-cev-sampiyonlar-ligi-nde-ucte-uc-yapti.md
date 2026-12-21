@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-eczacibasi-peron-istanbul-cev-sampiyonlar-ligi-nde-ucte-uc-yapti-8e4a6c.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-eczacibasi-peron-istanbul-cev-sampiyonlar-ligi-nde-ucte-uc-yapti-4a75e8.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-eczacibasi-peron-istanbul-cev-sampiyonlar-ligi-nde-ucte-uc-yapti-812a3b.jpg
-sabit: true
 ---
 ECZACIBAŞI PERON İSTANBUL, CEV ŞAMPİYONLAR LİGİ'NDE ÜÇTE ÜÇ YAPTI!
 
