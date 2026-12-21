@@ -3,7 +3,6 @@ title: "İzmir'in Avrupa Gururu Zehra Gürbüz! Avrupa Şampiyonası'nda Gümü�
 date: 2026-12-19T12:10:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-izmir-in-avrupa-gururu-zehra-gurbuz-avrupa-sampiyonasi-nda-gumus-madal-7cb39e.jpg
 bolum: spor
-sabit: true
 ---
 İzmir'in Avrupa Gururu Zehra Gürbüz! Avrupa Şampiyonası'nda Gümüş Madalya Kazandı
 
