@@ -3,7 +3,6 @@ title: "ALTINORDU GENÇ KIZLAR SÜPER LİG FİNAL GRUBU'NA YÜKSELDİ! İZMİR D
 date: 2026-12-17T22:53:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-17-altinordu-genc-kizlar-super-lig-final-grubu-na-yukseldi-izmir-dsi-kars-13f11c.jpg
 bolum: altyapi
-sabit: true
 ---
 ALTINORDU GENÇ KIZLAR SÜPER LİG FİNAL GRUBU'NA YÜKSELDİ! İZMİR DSİ KARŞISINDA ÖNEMLİ GALİBİYET
 
