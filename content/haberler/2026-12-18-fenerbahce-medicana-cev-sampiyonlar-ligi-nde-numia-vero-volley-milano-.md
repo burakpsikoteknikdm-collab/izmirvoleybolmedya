@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-fenerbahce-medicana-cev-sampiyonlar-ligi-nde-numia-vero-volley-milano--cb7ce8.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-fenerbahce-medicana-cev-sampiyonlar-ligi-nde-numia-vero-volley-milano--86805a.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-18-fenerbahce-medicana-cev-sampiyonlar-ligi-nde-numia-vero-volley-milano--7a1552.jpg
-sabit: true
 ---
 Fenerbahçe Medicana, CEV Şampiyonlar Ligi'nde Numia Vero Volley Milano Deplasmanından Mağlubiyetle Döndü
 
