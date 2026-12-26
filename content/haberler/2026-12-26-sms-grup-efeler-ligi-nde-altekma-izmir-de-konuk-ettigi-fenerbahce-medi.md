@@ -1,13 +1,13 @@
 ---
 title: "SMS Grup Efeler Ligi’nde Altekma, İzmir’de konuk ettiği Fenerbahçe Medicana karşısında sahadan mağlubiyetle ayrıldı."
 date: 2026-12-26T18:23:00.000+03:00
-image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-d1ca9d.jpg
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-80251e.jpg
 lig: efeler-ligi
 bolum: takimlar
 galeri:
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-d1ca9d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-dba100.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-abf62e.jpg
-  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-sms-grup-efeler-ligi-nde-altekma-izmir-de-konuk-ettigi-fenerbahce-medi-c3ffb1.jpg
 sabit: true
 ---
 SMS Grup Efeler Ligi’nde Altekma, İzmir’de konuk ettiği Fenerbahçe Medicana karşısında sahadan mağlubiyetle ayrıldı.
