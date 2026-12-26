@@ -4,6 +4,10 @@ date: 2026-12-26T16:46:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-faab8e.jpg
 lig: efeler-ligi
 bolum: spor
+galeri:
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-443273.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-a734b6.jpg
+  - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-26-ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-33e615.jpg
 sabit: true
 ---
 Ziraat Bankkart, Efeler Ligi'nde İlk Devreyi Lider Tamamladı! 
