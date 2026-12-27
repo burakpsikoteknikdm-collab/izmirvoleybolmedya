@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-sms-grup-efeler-ligi-nde-12-0ef957.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-sms-grup-efeler-ligi-nde-12-b9beaa.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-sms-grup-efeler-ligi-nde-12-8a83a3.jpg
-sabit: true
 ---
 SMS Grup Efeler Ligi'nde 12. Hafta Heyecanı Sürüyor: Altekma Deplasmanda Mağlup Oldu 
 
