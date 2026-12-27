@@ -3,7 +3,6 @@ title: "İzmir Genç Kızlar Süper Lig Final Grubu'nda Heyecan Başlıyor!   Al
 date: 2026-12-23T11:18:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-izmir-genc-kizlar-super-lig-final-grubu-nda-heyecan-basliyor-altinordu-8b647d.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Genç Kızlar Süper Lig Final Grubu'nda Heyecan Başlıyor! 
 
