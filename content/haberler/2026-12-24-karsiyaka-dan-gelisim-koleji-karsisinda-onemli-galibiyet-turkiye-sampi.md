@@ -3,7 +3,6 @@ title: "Karşıyaka'dan Gelişim Koleji Karşısında Önemli Galibiyet! Türkiy
 date: 2026-12-24T22:41:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-24-karsiyaka-dan-gelisim-koleji-karsisinda-onemli-galibiyet-turkiye-sampi-1f0828.jpg
 bolum: altyapi
-sabit: true
 ---
 Karşıyaka'dan Gelişim Koleji Karşısında Önemli Galibiyet! Türkiye Şampiyonası Yolunda Avantaj Sağladı 
 
