@@ -3,7 +3,6 @@ title: "İzmir Voleybolunda Örnek Davranış!   Torbalı Gelişimli Ada Değer'
 date: 2026-12-25T17:31:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-25-img-20261225-wa0015-2-258e37.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Voleybolunda Örnek Davranış! 
 
