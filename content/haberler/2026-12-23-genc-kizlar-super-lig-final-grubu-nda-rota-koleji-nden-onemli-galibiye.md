@@ -3,7 +3,6 @@ title: "Genç Kızlar Süper Lig Final Grubu'nda Rota Koleji'nden Önemli Galibi
 date: 2026-12-23T21:20:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-genc-kizlar-super-lig-final-grubu-nda-rota-koleji-nden-onemli-galibiye-70eb4a.jpg
 bolum: altyapi
-sabit: true
 ---
 Genç Kızlar Süper Lig Final Grubu'nda Rota Koleji'nden Önemli Galibiyet! 
 
