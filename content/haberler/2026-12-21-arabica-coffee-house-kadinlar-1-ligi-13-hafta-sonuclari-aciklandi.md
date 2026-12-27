@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-01ma798zw67g8s9hyz8x7zn0wa-da8fb9.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-01ma79902ehney44xt2xwdjqda-d59c32.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-01ma798zg0hn4ekavhakhzz5et-947e83.jpg
-sabit: true
 ---
 Arabica Coffee House Kadınlar 1. Ligi 13. Hafta Sonuçları Açıklandı! 
 
