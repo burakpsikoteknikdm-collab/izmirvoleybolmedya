@@ -3,7 +3,6 @@ title: "Karşıyaka – Gelişim Koleji Genç Kızlar Süper Lig Final Grubu Ma�
 date: 2026-12-23T23:57:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-karsiyaka-gelisim-koleji-genc-kizlar-super-lig-final-grubu-maci-canli--4e02d8.jpg
 bolum: altyapi
-sabit: true
 ---
 Karşıyaka – Gelişim Koleji Genç Kızlar Süper Lig Final Grubu Maçı Canlı Yayında! 
 
