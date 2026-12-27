@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-karsiyaka-taraftari-onunde-kazandi-d7a0b8.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-karsiyaka-taraftari-onunde-kazandi-1e042e.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-karsiyaka-taraftari-onunde-kazandi-a30b9c.jpg
-sabit: true
 ---
 Karşıyaka, Taraftarı Önünde Kazandı
 
