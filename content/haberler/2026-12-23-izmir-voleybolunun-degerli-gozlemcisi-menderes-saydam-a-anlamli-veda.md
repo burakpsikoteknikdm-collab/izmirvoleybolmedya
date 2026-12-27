@@ -7,7 +7,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-izmir-voleybolunun-degerli-gozlemcisi-menderes-saydam-a-anlamli-veda-8ad3a6.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-izmir-voleybolunun-degerli-gozlemcisi-menderes-saydam-a-anlamli-veda-fb8211.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-izmir-voleybolunun-degerli-gozlemcisi-menderes-saydam-a-anlamli-veda-077315.jpg
-sabit: true
 ---
 İzmir Voleybolunun Değerli Gözlemcisi Menderes Saydam'a Anlamlı Veda 
 
