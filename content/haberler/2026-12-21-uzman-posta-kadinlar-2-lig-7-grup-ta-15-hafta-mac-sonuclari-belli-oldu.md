@@ -4,7 +4,6 @@ date: 2026-12-21T19:44:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-kadin-voleybol-a-takimimiz-bu-aksam-bergamaya-konuk-oldu-ve-bergama-be-1ca296.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Kadınlar 2. Lig 7. Grup'ta 15. Hafta Maç Sonuçları Belli Oldu 
 
