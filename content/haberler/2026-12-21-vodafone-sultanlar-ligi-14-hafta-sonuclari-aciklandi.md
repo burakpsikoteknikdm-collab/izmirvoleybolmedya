@@ -3,7 +3,6 @@ title: "Vodafone Sultanlar Ligi 14. Hafta Sonuçları Açıklandı!"
 date: 2026-12-21T10:29:00.000+03:00
 lig: sultanlar-ligi
 bolum: takimlar
-sabit: true
 ---
 Vodafone Sultanlar Ligi 14. Hafta Sonuçları Açıklandı! 
 
