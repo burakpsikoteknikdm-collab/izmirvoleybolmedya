@@ -4,7 +4,6 @@ date: 2026-12-23T12:42:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-filenin-sultanlari-na-turkiye-altin-marka-odulleri-nde-yilin-takimi-od-6b938c.jpg
 lig: sultanlar-ligi
 bolum: milli
-sabit: true
 ---
 Filenin Sultanları'na Türkiye Altın Marka Ödülleri'nde Yılın Takımı Ödülü! 
 
