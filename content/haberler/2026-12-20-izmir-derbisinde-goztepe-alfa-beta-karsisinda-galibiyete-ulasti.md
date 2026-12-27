@@ -3,7 +3,6 @@ title: "İZMİR DERBİSİNDE GÖZTEPE, ALFA BETA KARŞISINDA GALİBİYETE ULAŞT
 date: 2026-12-20T15:56:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-20-izmir-derbisinde-goztepe-alfa-beta-karsisinda-galibiyete-ulasti-071d1d.jpg
 bolum: altyapi
-sabit: true
 ---
 İZMİR DERBİSİNDE GÖZTEPE, ALFA BETA KARŞISINDA GALİBİYETE ULAŞTI 
 
