@@ -3,7 +3,6 @@ title: "İzmir Midi Kızlar Süper Lig Final Grubu'nda Dost Spor'dan Muhteşem G
 date: 2026-12-23T00:22:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-izmir-midi-kizlar-super-lig-final-grubu-nda-dost-spor-dan-muhtesem-ger-57b4b5.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Midi Kızlar Süper Lig Final Grubu'nda Dost Spor'dan Muhteşem Geri Dönüş! 
 
