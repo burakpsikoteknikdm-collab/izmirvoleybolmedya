@@ -4,7 +4,6 @@ date: 2026-12-21T19:14:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-uzman-posta-kadinlar-2-lig-6-grup-ta-11-c63663.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Kadınlar 2. Lig 6. Grup'ta 11. Hafta Maç Sonuçları Belli Oldu 
 
