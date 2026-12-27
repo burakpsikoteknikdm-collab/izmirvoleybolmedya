@@ -6,7 +6,6 @@ bolum: milli
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-24-u16-erkek-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankara-da--27a2e2.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-24-u16-erkek-milli-takimimiz-avrupa-sampiyonasi-elemeleri-icin-ankara-da--ed905c.jpg
-sabit: true
 ---
 U16 Erkek Milli Takımımız Avrupa Şampiyonası Elemeleri İçin Ankara'da Kampa Girdi! 
 
