@@ -4,7 +4,6 @@ date: 2026-12-21T18:38:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-uzman-posta-erkekler-2-lig-de-13-265379.jpg
 lig: erkekler-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Erkekler 2. Lig'de 13. Hafta Maç Sonuçları Belli Oldu 
 
