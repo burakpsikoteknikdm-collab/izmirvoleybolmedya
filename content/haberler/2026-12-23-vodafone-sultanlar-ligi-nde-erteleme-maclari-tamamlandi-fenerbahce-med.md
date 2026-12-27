@@ -6,7 +6,6 @@ lig: sultanlar-ligi
 bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-vodafone-sultanlar-ligi-nde-erteleme-maclari-tamamlandi-fenerbahce-med-fd8d8f.jpg
-sabit: true
 ---
 Vodafone Sultanlar Ligi'nde Erteleme Maçları Tamamlandı: Fenerbahçe Medicana Liderliğini Sürdürdü 
 
