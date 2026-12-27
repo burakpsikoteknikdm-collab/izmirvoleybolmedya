@@ -4,7 +4,6 @@ date: 2026-12-25T16:57:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-25-uzman-posta-kadinlar-2-ligi-6-grup-ta-12-e57269.jpg
 lig: kadinlar-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Kadınlar 2. Ligi 6. Grup'ta 12. Hafta Heyecanı Başlıyor! İzmir Takımları Sahada 
 
