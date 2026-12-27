@@ -3,7 +3,6 @@ title: "İzmir Midi Kızlar Süper Lig Final Grubu'nda Altınordu ile Dost Spor 
 date: 2026-12-19T23:40:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-izmir-midi-kizlar-super-lig-final-grubu-nda-altinordu-ile-dost-spor-ka-6a7c79.jpg
 bolum: takimlar
-sabit: true
 ---
 İzmir Midi Kızlar Süper Lig Final Grubu'nda Altınordu ile Dost Spor Karşı Karşıya Geldi
 
