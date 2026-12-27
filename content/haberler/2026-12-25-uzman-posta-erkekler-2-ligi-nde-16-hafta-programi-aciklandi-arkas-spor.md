@@ -4,7 +4,6 @@ date: 2026-12-25T17:50:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-25-uzman-posta-erkekler-2-ligi-nde-16-8d759e.jpg
 lig: erkekler-2-ligi
 bolum: takimlar
-sabit: true
 ---
 Uzman Posta Erkekler 2. Ligi'nde 16. Hafta Programı Açıklandı: 
 
