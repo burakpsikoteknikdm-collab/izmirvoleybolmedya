@@ -3,7 +3,6 @@ title: "İzmir Küçük Kızlar Derbisinde Büyük Heyecan! Alfa Beta'dan Muhte�
 date: 2026-12-22T21:45:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-izmir-kucuk-kizlar-derbisinde-buyuk-heyecan-alfa-beta-dan-muhtesem-ger-7b0472.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Küçük Kızlar Derbisinde Büyük Heyecan! Alfa Beta'dan Muhteşem Geri Dönüş 
 
