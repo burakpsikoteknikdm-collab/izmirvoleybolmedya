@@ -3,7 +3,6 @@ title: "Yıldız Kızlar Süper Lig Final Grubu'nda Karşıyaka'dan Önemli Gali
 date: 2026-12-22T22:12:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-22-yildiz-kizlar-super-lig-final-grubu-nda-karsiyaka-dan-onemli-galibiyet-fb123e.jpg
 bolum: altyapi
-sabit: true
 ---
 Yıldız Kızlar Süper Lig Final Grubu'nda Karşıyaka'dan Önemli Galibiyet! 
 
