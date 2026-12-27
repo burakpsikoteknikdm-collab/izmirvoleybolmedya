@@ -8,7 +8,6 @@ galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-arkas-spor-dan-namaglup-liderlik-izmir-temsilcisi-ilk-yariyi-13-te-13--4a8a5d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-arkas-spor-dan-namaglup-liderlik-izmir-temsilcisi-ilk-yariyi-13-te-13--bb477d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-23-arkas-spor-dan-namaglup-liderlik-izmir-temsilcisi-ilk-yariyi-13-te-13--6cc718.jpg
-sabit: true
 ---
 Arkas Spor'dan Namağlup Liderlik! İzmir Temsilcisi İlk Yarıyı 13'te 13 Yaparak Tamamladı 
 
