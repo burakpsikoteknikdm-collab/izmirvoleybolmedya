@@ -3,7 +3,6 @@ title: "Küçük Kızlar Süper Lig Final Grubu'nda Erken Final Heyecanı!"
 date: 2026-12-21T22:34:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-gemini-generated-image-672b666e065f1719-66427a.jpg
 bolum: altyapi
-sabit: true
 ---
 Küçük Kızlar Süper Lig Final Grubu'nda Erken Final Heyecanı! 
 
