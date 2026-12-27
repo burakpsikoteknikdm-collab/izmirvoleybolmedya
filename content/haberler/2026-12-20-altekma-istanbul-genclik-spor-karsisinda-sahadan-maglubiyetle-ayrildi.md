@@ -7,7 +7,6 @@ bolum: takimlar
 galeri:
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-altekma-istanbul-genclik-spor-karsisinda-sahadan-maglubiyetle-ayrildi-990e2d.jpg
   - https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-altekma-istanbul-genclik-spor-karsisinda-sahadan-maglubiyetle-ayrildi-30d64a.jpg
-sabit: true
 ---
 ALTEKMA, İSTANBUL GENÇLİK SPOR KARŞISINDA SAHADAN MAĞLUBİYETLE AYRILDI
 
