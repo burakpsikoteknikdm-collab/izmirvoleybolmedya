@@ -3,7 +3,6 @@ title: "İzmir Midi Kızlar Süper Lig Final Grubu'nda Büyük Derbi!"
 date: 2026-12-20T00:05:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-19-izmir-midi-kizlar-super-lig-final-grubu-nda-buyuk-derbi-9f769a.jpg
 bolum: altyapi
-sabit: true
 ---
 İzmir Midi Kızlar Süper Lig Final Grubu'nda Büyük Derbi!
 
