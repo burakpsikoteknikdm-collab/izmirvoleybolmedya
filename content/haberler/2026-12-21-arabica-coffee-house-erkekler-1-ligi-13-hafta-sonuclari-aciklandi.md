@@ -4,7 +4,6 @@ date: 2026-12-21T18:08:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-21-fb-img-1797865634592-8a67d0.jpg
 lig: erkekler-1-ligi
 bolum: takimlar
-sabit: true
 ---
 Arabica Coffee House Erkekler 1. Ligi 13. Hafta Sonuçları Açıklandı! 
 
