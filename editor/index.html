@@ -261,6 +261,9 @@ textarea.girdi{min-height:260px;resize:vertical;line-height:1.6}
       <textarea class="girdi" id="fIcerik" placeholder="Haberi yazın. Paragrafları boş bir satırla ayırın."></textarea>
       <div class="onizleme" id="onizleme" hidden></div>
     </div>
+    <label class="alan"><span>Yazan</span><input class="girdi" id="fYazar" maxlength="300" placeholder="Örn. Ad Soyad"><div class="ipucu">Haberin altında ad görünür. Son yazdığınız ad yeni haberlerde hazır gelir.</div></label>
+    <label class="alan"><span>Haber Kaynağı</span><input class="girdi" id="fKaynak" maxlength="300" placeholder="Örn. TVF, kulüp açıklaması ya da haberin linki"><div class="ipucu">Bilgi başka bir yerden alındıysa yazın. Kendi haberinizse boş bırakın.</div></label>
+    <label class="alan"><span>Fotoğraf Kaynağı</span><input class="girdi" id="fFotoKaynak" maxlength="300" placeholder="Örn. TVF, Göztepe SK, Zafer Elli"></label>
     <button type="button" class="btn kirmizi tam" id="silBtn" hidden>Haberi Sil</button>
   </main>
   <div class="alt-cubuk">
@@ -467,6 +470,7 @@ async function duzenAc(ad) {
     duzen = { ad: null, sha: null, fotolar: [] };
     $('#duzenBaslik').textContent = 'Yeni Haber';
     $('#fBaslik').value = ''; $('#fTarih').value = yerelTarih(new Date()); $('#fLig').value = ''; $('#fBolum').value = ''; $('#fSabit').checked = false; $('#fIcerik').value = '';
+    $('#fYazar').value = localStorage.getItem('ivm_yazar') || ''; $('#fKaynak').value = ''; $('#fFotoKaynak').value = '';
     fotoCiz();
     $('#silBtn').hidden = true; $('#kaydetBtn').textContent = 'Yayınla';
     goster('duzen');
@@ -481,12 +485,13 @@ async function duzenAc(ad) {
     $('#duzenBaslik').textContent = 'Haberi Düzenle';
     $('#fBaslik').value = h.title; $('#fTarih').value = h.date ? yerelTarih(h.date) : yerelTarih(new Date());
     $('#fLig').value = h.lig || ''; $('#fBolum').value = h.bolum || ''; $('#fSabit').checked = !!h.sabit; $('#fIcerik').value = h.body;
+    $('#fYazar').value = h.yazar || ''; $('#fKaynak').value = h.kaynak || ''; $('#fFotoKaynak').value = h.foto_kaynak || '';
     fotoCiz();
     $('#silBtn').hidden = false; $('#kaydetBtn').textContent = 'Güncelle';
   } catch (e) { duzenHata(e.message); }
   ['#fBaslik', '#fTarih', '#fLig', '#fIcerik', '#kaydetBtn'].forEach(s => $(s).disabled = false);
 }
-['#fBaslik', '#fTarih', '#fLig', '#fBolum', '#fIcerik', '#fSabit'].forEach(s => $(s).addEventListener('input', () => degisti = true));
+['#fBaslik', '#fTarih', '#fLig', '#fBolum', '#fIcerik', '#fSabit', '#fYazar', '#fKaynak', '#fFotoKaynak'].forEach(s => $(s).addEventListener('input', () => degisti = true));
 
 function geriDon() {
   if (degisti && !confirm('Kaydedilmemiş değişiklikler silinecek. Çıkılsın mı?')) return;
@@ -609,9 +614,10 @@ $('#kaydetBtn').onclick = async () => {
   try {
     const kayit = await api('kaydet', { govde: {
       ad: duzen.ad, sha: duzen.sha, title, date: new Date($('#fTarih').value).toISOString(),
-      lig: $('#fLig').value, bolum: $('#fBolum').value, sabit: $('#fSabit').checked, image: duzen.fotolar[0] || '', galeri: duzen.fotolar.slice(1), body: $('#fIcerik').value
+      lig: $('#fLig').value, bolum: $('#fBolum').value, yazar: $('#fYazar').value, kaynak: $('#fKaynak').value, foto_kaynak: $('#fFotoKaynak').value, sabit: $('#fSabit').checked, image: duzen.fotolar[0] || '', galeri: duzen.fotolar.slice(1), body: $('#fIcerik').value
     } });
     degisti = false;
+    if (!duzen.ad) localStorage.setItem('ivm_yazar', $('#fYazar').value.trim());
     bildir(duzen.ad ? 'Haber güncellendi. Sitede birkaç dakika içinde görünür.' : 'Haber yayınlandı!' + (kayit.bildirim && kayit.bildirim.gonderilen ? ' ' + kayit.bildirim.gonderilen + ' aboneye bildirim gönderildi.' : ' Sitede birkaç dakika içinde görünür.'), 'iyi');
     listeAc();
   } catch (e) { duzenHata(e.message); }

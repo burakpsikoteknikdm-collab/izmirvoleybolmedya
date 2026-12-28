@@ -93,6 +93,7 @@ function olustur(h) {
   if (h.image) s += `image: ${h.image}\n`;
   if (h.lig) s += `lig: ${h.lig}\n`;
   if (h.bolum) s += `bolum: ${h.bolum}\n`;
+  for (const k of ['yazar', 'kaynak', 'foto_kaynak']) if (h[k]) s += `${k}: "${tek(h[k])}"\n`;
   if (h.galeri && h.galeri.length) s += 'galeri:\n' + h.galeri.map(g => `  - ${g}\n`).join('');
   if (h.sabit) s += `sabit: true\n`;
   return s + `---\n${String(h.body || '').replace(/\r\n/g, '\n').trim()}\n`;
@@ -159,7 +160,7 @@ module.exports = async (req, res) => {
       if (!gecerliHaberAdi(ad)) return gonder(400, { hata: 'Geçersiz haber' });
       const d = await gh(`/contents/${HABER_KLASORU}/${yolKodla(ad)}?ref=${DAL}`);
       const f = ayristir(Buffer.from(d.content, 'base64').toString('utf8')) || {};
-      return gonder(200, { ad, sha: d.sha, title: f.title || '', date: f.date || '', image: f.image || '', galeri: Array.isArray(f.galeri) ? f.galeri : [], lig: f.lig || '', bolum: f.bolum || '', sabit: f.sabit === 'true', body: f.body || '' });
+      return gonder(200, { ad, sha: d.sha, title: f.title || '', date: f.date || '', image: f.image || '', galeri: Array.isArray(f.galeri) ? f.galeri : [], lig: f.lig || '', bolum: f.bolum || '', yazar: f.yazar || '', kaynak: f.kaynak || '', foto_kaynak: f.foto_kaynak || '', sabit: f.sabit === 'true', body: f.body || '' });
     }
 
     // Site ayarları ve kurumsal sayfalar (yalnızca bu dosyalar)
@@ -293,9 +294,10 @@ module.exports = async (req, res) => {
       const gorselMi = u => /^\/images\/uploads\/[^/\\\s]+$/.test(u || '') || (String(u || '').startsWith(GORSEL_DEPO) && /^[^/\\\s?#]+$/.test(String(u).slice(GORSEL_DEPO.length)));
       const image = gorselMi(g.image) ? g.image : '';
       const galeri = (Array.isArray(g.galeri) ? g.galeri : []).filter(gorselMi).slice(0, 3);
+      const kisa = v => String(v || '').replace(/\s+/g, ' ').trim().slice(0, 300);
       // Türkiye saatiyle ISO tarih
       const tr = new Date(date.getTime() + 3 * 3600e3).toISOString().replace('Z', '+03:00');
-      const icerik = Buffer.from(olustur({ title, date: tr, image, galeri: image ? galeri : [], lig, bolum, sabit: g.sabit === true, body: g.body })).toString('base64');
+      const icerik = Buffer.from(olustur({ title, date: tr, image, galeri: image ? galeri : [], lig, bolum, yazar: kisa(g.yazar), kaynak: kisa(g.kaynak), foto_kaynak: kisa(g.foto_kaynak), sabit: g.sabit === true, body: g.body })).toString('base64');
 
       let ad = g.ad, sha = g.sha;
       if (ad) {

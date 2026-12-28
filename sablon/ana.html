@@ -471,13 +471,13 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
         <button class="dd-btn" type="button" aria-expanded="false" aria-controls="ddMenu">Ligler ▾</button>
         <div class="dd-menu" id="ddMenu">
           <small>Üst Ligler</small>
-          <a href="#lig/sultanlar-ligi">Sultanlar Ligi</a>
-          <a href="#lig/efeler-ligi">Efeler Ligi</a>
+          <a href="/lig/sultanlar-ligi">Sultanlar Ligi</a>
+          <a href="/lig/efeler-ligi">Efeler Ligi</a>
           <small>Alt Ligler</small>
-          <a href="#lig/kadinlar-1-ligi">Kadınlar 1. Ligi</a>
-          <a href="#lig/erkekler-1-ligi">Erkekler 1. Ligi</a>
-          <a href="#lig/kadinlar-2-ligi">Kadınlar 2. Ligi</a>
-          <a href="#lig/erkekler-2-ligi">Erkekler 2. Ligi</a>
+          <a href="/lig/kadinlar-1-ligi">Kadınlar 1. Ligi</a>
+          <a href="/lig/erkekler-1-ligi">Erkekler 1. Ligi</a>
+          <a href="/lig/kadinlar-2-ligi">Kadınlar 2. Ligi</a>
+          <a href="/lig/erkekler-2-ligi">Erkekler 2. Ligi</a>
         </div>
       </div>
       <a href="#program">Maç Programı</a>
@@ -496,14 +496,14 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
 
 <main id="top">
   <h1 class="gizli">İzmir Voleybol Haberleri, Maç Sonuçları ve Canlı Yayın – İzmir Voleybol Medya</h1>
-  <section class="manset" id="manset" hidden>
+  <section class="manset" id="manset"<!--SSR:mansetgizli--> hidden<!--/SSR:mansetgizli-->>
     <div class="wrap manset-grid">
-      <div id="mansetAna"></div>
-      <div class="manset-yan" id="mansetYan"></div>
+      <div id="mansetAna"><!--SSR:manset--><!--/SSR:manset--></div>
+      <div class="manset-yan" id="mansetYan"><!--SSR:mansetyan--><!--/SSR:mansetyan--></div>
     </div>
   </section>
 
-  <section class="hero" id="hero">
+  <section class="hero" id="hero"<!--SSR:herogizli--><!--/SSR:herogizli-->>
     <svg class="ball" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="3" aria-hidden="true"><circle cx="100" cy="100" r="96"/><path d="M100 4c-26 30-26 62 0 96s26 66 0 96M8 70c40 4 70 20 92 30s52 26 92 22M12 140c40-6 66-22 88-40s56-30 92-30"/></svg>
     <svg class="court" viewBox="0 0 380 200" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round">
       <rect width="380" height="200" rx="8" fill="#4f7dff" fill-opacity=".28" stroke="none"/>
@@ -563,7 +563,7 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
         </div>
       </div>
       <div class="carousel">
-        <div class="track" id="track"><div class="msg">Haberler yükleniyor…</div></div>
+        <div class="track" id="track"><!--SSR:haberler--><div class="msg">Haberler yükleniyor…</div><!--/SSR:haberler--></div>
       </div>
       <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9798524131017882" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
     </div>
@@ -572,14 +572,14 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
   <section class="section akis" id="akisTakimlar">
     <div class="wrap">
       <div class="baslik-satir"><h2>İzmir Takımlarımız</h2><a class="tumu" href="#bolum/takimlar">Tümü →</a></div>
-      <div id="akisTakimlarIcerik"><div class="msg">Haberler yükleniyor…</div></div>
+      <div id="akisTakimlarIcerik"><!--SSR:takimlar--><div class="msg">Haberler yükleniyor…</div><!--/SSR:takimlar--></div>
     </div>
   </section>
 
   <section class="section akis" id="akisAltyapi">
     <div class="wrap">
       <div class="baslik-satir"><h2>İzmir Altyapı Takımlarımız</h2><a class="tumu" href="#bolum/altyapi">Tümü →</a></div>
-      <div id="akisAltyapiIcerik"><div class="msg">Haberler yükleniyor…</div></div>
+      <div id="akisAltyapiIcerik"><!--SSR:altyapi--><div class="msg">Haberler yükleniyor…</div><!--/SSR:altyapi--></div>
     </div>
   </section>
 
@@ -590,7 +590,7 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
         <button class="tile" id="macTile" type="button">
           <span class="ust"><span class="canli-nokta"></span>Canlı Güncellenir</span>
           <b id="macBaslik">Bu Haftanın Maçları</b>
-          <small id="macOzet">Maçlar yükleniyor…</small>
+          <small id="macOzet">İzmir il liglerinin haftalık maç takvimi</small>
           <span class="ok" aria-hidden="true">→</span>
         </button>
         <button class="tile" id="puanTile" type="button">
@@ -605,29 +605,29 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
 
   <section class="section akis" id="akisLigler">
     <div class="wrap">
-      <div class="baslik-satir"><h2>Ligler</h2><a class="tumu" href="#lig/sultanlar-ligi">Puan Durumları →</a></div>
-      <div class="lig-kartlar" id="akisLiglerIcerik"><div class="msg">Puan durumları yükleniyor…</div></div>
+      <div class="baslik-satir"><h2>Ligler</h2><a class="tumu" href="/lig/sultanlar-ligi">Puan Durumları →</a></div>
+      <div class="lig-kartlar" id="akisLiglerIcerik"><!--SSR:ligler--><div class="msg">Puan durumları yükleniyor…</div><!--/SSR:ligler--></div>
     </div>
   </section>
 
   <section class="section akis" id="akisMilli">
     <div class="wrap">
       <div class="baslik-satir"><h2>Milli Takımlar</h2><a class="tumu" href="#bolum/milli">Tümü →</a></div>
-      <div id="akisMilliIcerik"><div class="msg">Haberler yükleniyor…</div></div>
+      <div id="akisMilliIcerik"><!--SSR:milli--><div class="msg">Haberler yükleniyor…</div><!--/SSR:milli--></div>
     </div>
   </section>
 
   <section class="section akis" id="akisSpor">
     <div class="wrap">
       <div class="baslik-satir"><h2>Spor Haberleri</h2><a class="tumu" href="#bolum/spor">Tümü →</a></div>
-      <div id="akisSporIcerik"><div class="msg">Haberler yükleniyor…</div></div>
+      <div id="akisSporIcerik"><!--SSR:spor--><div class="msg">Haberler yükleniyor…</div><!--/SSR:spor--></div>
     </div>
   </section>
 
   <section class="section akis" id="akisGundem">
     <div class="wrap">
       <div class="baslik-satir"><h2>Güncel Gündem Haberleri</h2><a class="tumu" href="#bolum/gundem">Tümü →</a></div>
-      <div id="akisGundemIcerik"><div class="msg">Haberler yükleniyor…</div></div>
+      <div id="akisGundemIcerik"><!--SSR:gundem--><div class="msg">Haberler yükleniyor…</div><!--/SSR:gundem--></div>
     </div>
   </section>
 
@@ -642,37 +642,6 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
   </section>
 
 
-  <section class="section" id="ligView" hidden>
-    <div class="wrap">
-      <div class="lig-ust">
-        <h2 id="ligAd">Puan Durumu</h2>
-        <a href="#top" class="geri">← Ana Sayfa</a>
-      </div>
-      <div class="chips" id="ligChips"></div>
-      <div class="lig-grid">
-        <div class="box">
-          <header>
-            <div class="sekmeler" role="tablist" aria-label="Lig bilgisi">
-              <button class="sekme aktif" type="button" role="tab" aria-selected="true" data-sekme="puan">Puan Durumu</button>
-              <button class="sekme" type="button" role="tab" aria-selected="false" data-sekme="fikstur">Bu Haftanın Fikstürü</button>
-            </div>
-            <select id="grupSec" aria-label="Grup seç" hidden></select>
-          </header>
-          <div class="hafta-nav" id="haftaNav" hidden>
-            <button type="button" id="haftaOnce" aria-label="Önceki hafta">‹</button>
-            <b id="haftaAd"></b>
-            <button type="button" id="haftaSonra" aria-label="Sonraki hafta">›</button>
-          </div>
-          <div id="ligTablo"><div class="msg">Puan durumu yükleniyor…</div></div>
-          <div class="mac-alt"><span class="canli-nokta"></span><span id="ligGuncel">Otomatik güncellenir</span><a id="ligKaynak" href="https://tvf.org.tr" target="_blank" rel="noopener" style="margin-left:auto;color:var(--blue);font-weight:600">TVF'de Aç</a></div>
-        </div>
-        <aside class="box">
-          <header><h3 id="ligHaberBaslik">Lig Haberleri</h3><a href="#haberler">Tüm Haberler</a></header>
-          <div class="yan" id="ligHaberler"><div class="msg">Haberler yükleniyor…</div></div>
-        </aside>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="footer" id="iletisim">
@@ -686,7 +655,7 @@ dialog::backdrop{background:rgba(11,31,77,.72)}
       <a href="#haberler">Haberler</a>
       <a href="#bolum/takimlar">İzmir Takımlarımız</a>
       <a href="#bolum/altyapi">İzmir Altyapı Takımlarımız</a>
-      <a href="#lig/sultanlar-ligi">Ligler</a>
+      <a href="/lig/sultanlar-ligi">Ligler</a>
       <a href="#bolum/milli">Milli Takımlar</a>
       <a href="#bolum/spor">Spor Haberleri</a>
       <a href="#bolum/gundem">Güncel Gündem Haberleri</a>
@@ -856,7 +825,7 @@ function safeHtml(md) {
 }
 
 /* Kartları çiz */
-let haberListesi = null, aktifLig = null; // aktifLig: açık lig sayfası (haberler önbellekten erken yüklenebildiği için burada tanımlı)
+let haberListesi = null;
 function render(list) {
   const track = $('#track');
   track.textContent = '';
@@ -890,6 +859,8 @@ function openNews(n, adrestenAcildi) {
   if (fotolar.length === 1) { const im = document.createElement('img'); resimKur(im, fotolar[0], 1080); im.alt = n.title; $('#di').append(im); }
   else if (fotolar.length > 1) $('#di').append(galeriOlustur(fotolar, n.title));
   $('#db').innerHTML = safeHtml(n.body);
+  const kunye = [['Yazan', n.yazar], ['Kaynak', n.kaynak], ['Fotoğraf', n.foto_kaynak]].filter(([, v]) => typeof v === 'string' && v);
+  if (kunye.length) { const k = document.createElement('p'); k.style.cssText = 'font-size:.9rem;color:var(--muted)'; k.textContent = kunye.map(([a, v]) => a + ': ' + v).join(' · '); $('#db').append(k); }
   paylasHazirla(n);
   // Beğeni ve yorumlar (etkilesim.js)
   if (n.ad && window.IVM_etkilesim) IVM_etkilesim($('#etkilesim'), n.ad); else $('#etkilesim').textContent = '';
@@ -1101,7 +1072,7 @@ function mansetCiz(list) {
 // Ana sayfa bölümlerinin görünürlüğü (lig/milli sayfası açıkken hepsi gizli)
 function anaDuzen() {
   const ana = !/^#(lig|milli|bolum)\//.test(location.hash);
-  const haberVar = !!(haberListesi && haberListesi.length);
+  const haberVar = !!(haberListesi && haberListesi.length) || !!$('#mansetAna a');
   $('#manset').hidden = !ana || !haberVar;
   $('#hero').hidden = !ana || haberVar;
   $('#reklamSerit').hidden = !ana || !reklamAktif;
@@ -1163,10 +1134,11 @@ function akisGec(yer, fn) {
 async function akisLigler() {
   const kutu = $('#akisLiglerIcerik');
   const sonuclar = await Promise.all(LIGLER.map(([k]) => fetch('/api/puan?lig=' + k).then(r => r.json()).catch(() => null)));
+  if (sonuclar.every(j => !j || !j.tablo) && $('#akisLiglerIcerik .lig-kart')) return; // sunucudan gelen tablo kalsın
   kutu.textContent = '';
   LIGLER.forEach(([k, ad], i) => {
     const j = sonuclar[i];
-    const a = document.createElement('a'); a.className = 'lig-kart'; a.href = '#lig/' + k;
+    const a = document.createElement('a'); a.className = 'lig-kart'; a.href = '/lig/' + k;
     const ust = document.createElement('header');
     const b = document.createElement('b'); b.textContent = ad;
     const sm = document.createElement('small'); sm.textContent = j && j.gruplar && j.gruplar.length ? 'Grup ' + j.grup : 'Puan Durumu';
@@ -1227,13 +1199,13 @@ async function loadNews() {
   mansetCiz(list);
   anaDuzen();
   sonDakikaCiz();
-  ligHaberleriCiz();
   bolumCiz();
   akisCiz();
   haberAdrestenAc();
 }
 function start() {
   loadNews().catch(() => {
+    if ($('#track .card')) return; // sunucudan gelen haberler ekranda kalsın
     $('#track').innerHTML = '<div class="msg">Haberler şu anda yüklenemedi. <button id="retry">Tekrar Dene</button></div>';
     $('#retry').onclick = () => { $('#track').innerHTML = '<div class="msg">Haberler yükleniyor…</div>'; start(); };
   });
@@ -1431,155 +1403,38 @@ ddler.forEach(d => d.querySelector('.dd-btn').onclick = e => {
 document.addEventListener('click', e => { if (!e.target.closest('.dd')) ddKapat(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') ddKapat(); });
 
-/* Lig sayfası: #lig/<lig>[/<grup>] — TVF puan durumu + haberlerimiz */
+/* Ligler: her ligin kendi sayfası var (/lig/<lig>, api/site.js) */
 const LIGLER = [
   ['sultanlar-ligi', 'Sultanlar Ligi'], ['efeler-ligi', 'Efeler Ligi'],
   ['kadinlar-1-ligi', 'Kadınlar 1. Ligi'], ['erkekler-1-ligi', 'Erkekler 1. Ligi'],
   ['kadinlar-2-ligi', 'Kadınlar 2. Ligi'], ['erkekler-2-ligi', 'Erkekler 2. Ligi']
 ];
 const anaBolumler = ['#canli', '#haberler', '#akisTakimlar', '#akisAltyapi', '#program', '#akisLigler', '#akisMilli', '#akisSpor', '#akisGundem'].map(s => $(s)); // manşet, hero ve reklam şeridi: anaDuzen()
-let ligZamanlayici = null;
-$('#ligChips').innerHTML = LIGLER.map(([k, ad]) => `<a class="chip" href="#lig/${k}" data-lig="${k}">${ad}</a>`).join('');
-$('#grupSec').onchange = e => { location.hash = `#lig/${aktifLig.lig}/${encodeURIComponent(e.target.value)}`; };
-
-function ligHaberleriCiz() {
-  const kutu = $('#ligHaberler');
-  if (!haberListesi || !aktifLig) return;
-  // Panelde "Lig" alanı bu lig seçilen haberler (gruptan bağımsız)
-  const ligAdi = (LIGLER.find(l => l[0] === aktifLig.lig) || [])[1] || '';
-  $('#ligHaberBaslik').textContent = ligAdi + ' Haberleri';
-  const liste = haberListesi.filter(n => n.lig === aktifLig.lig);
-  if (!liste.length) { kutu.innerHTML = `<div class="msg">${kacis(ligAdi)} için henüz haber yok.</div>`; return; }
-  kutu.textContent = '';
-  liste.slice(0, 8).forEach(n => {
-    const b = haberOgesi(n, 'h');
-    if (n.image) { const im = document.createElement('img'); resimKur(im, n.image, 256); im.alt = n.title; im.loading = 'lazy'; b.append(im); }
-    else { const d = document.createElement('span'); d.className = 'yok'; b.append(d); }
-    const tx = document.createElement('span');
-    const t = document.createElement('time'); t.textContent = fmt(n.date);
-    const h = document.createElement('b'); h.textContent = n.title;
-    tx.append(t, h); b.append(tx);
-    kutu.append(b);
-  });
-}
-
-/* Sekme: puan durumu | bu haftanın fikstürü */
-let ligSekme = 'puan', ligIstek = 0, fikstur = null, haftaSec = null;
-document.querySelectorAll('.sekme').forEach(b => b.onclick = () => {
-  if (ligSekme === b.dataset.sekme) return;
-  ligSekme = b.dataset.sekme;
-  haftaSec = null;
-  ligYukle(false);
-});
-$('#haftaOnce').onclick = () => { if (haftaSec > 0) { haftaSec--; haftaCiz(); } };
-$('#haftaSonra').onclick = () => { if (fikstur && haftaSec < fikstur.haftalar.length - 1) { haftaSec++; haftaCiz(); } };
-
-function ligYukle(yenile) {
-  document.querySelectorAll('.sekme').forEach(b => { const a = b.dataset.sekme === ligSekme; b.classList.toggle('aktif', a); b.setAttribute('aria-selected', a); });
-  $('#haftaNav').hidden = ligSekme !== 'fikstur';
-  return ligSekme === 'fikstur' ? fiksturYukle(yenile) : puanYukle(yenile);
-}
-
-// Gelen yanıt hâlâ ekrandaki lig/grup/sekmeye aitse true
-async function ligVeri(tur, yenile, yukleniyor) {
-  const { lig, grup } = aktifLig, no = ++ligIstek;
-  if (!yenile) { $('#ligTablo').innerHTML = `<div class="msg">${yukleniyor}</div>`; $('#haftaAd').textContent = ''; }
-  const j = await (await fetch(`/api/${tur}?lig=${lig}${grup ? '&grup=' + encodeURIComponent(grup) : ''}`)).json();
-  if (j.hata) throw 0;
-  if (no !== ligIstek) return null;
-  const sec = $('#grupSec');
-  sec.hidden = !j.gruplar.length;
-  sec.innerHTML = j.gruplar.map(g => `<option value="${kacis(g.deger)}"${g.deger === j.grup ? ' selected' : ''}>${kacis(g.ad)}</option>`).join('');
-  $('#ligKaynak').href = j.kaynak;
-  $('#ligGuncel').textContent = 'Son güncelleme ' + new Date(j.guncelleme).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
-  return j;
-}
-
-async function fiksturYukle(yenile) {
-  const lig = aktifLig.lig;
-  try {
-    const j = await ligVeri('fikstur', yenile, 'Fikstür yükleniyor…');
-    if (!j) return;
-    fikstur = j;
-    if (haftaSec === null || haftaSec >= j.haftalar.length) haftaSec = j.buHafta;
-    haftaCiz();
-  } catch (e) {
-    if (!yenile || !$('#ligTablo .mac')) $('#ligTablo').innerHTML = `<div class="msg">Fikstür şu an alınamadı. <a href="https://tvf.org.tr/lig/${lig}?sekme=fikstur" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">TVF'de Aç →</a></div>`;
-  }
-}
-
-function haftaCiz() {
-  const h = fikstur.haftalar[haftaSec];
-  if (!h) { $('#ligTablo').innerHTML = '<div class="msg">Bu lig için henüz fikstür yayınlanmadı.</div>'; return; }
-  $('#haftaAd').innerHTML = kacis(h.ad) + (haftaSec === fikstur.buHafta ? ' <span class="rozet">Bu Hafta</span>' : '');
-  $('#haftaOnce').disabled = haftaSec <= 0;
-  $('#haftaSonra').disabled = haftaSec >= fikstur.haftalar.length - 1;
-  let html = '', gun = '';
-  for (const m of h.maclar) {
-    if (m.tarih !== gun) { gun = m.tarih; html += `<div class="gun">${kacis(gun)}</div>`; }
-    const skorVar = m.evSet !== '' || m.misSet !== '';
-    html += `<div class="mac"><span class="ev">${kacis(m.ev)}</span>
-      <span class="skor${skorVar ? '' : ' yok'}">${skorVar ? kacis(m.evSet) + ' - ' + kacis(m.misSet) : kacis(m.saat || 'vs')}</span>
-      <span class="mis">${kacis(m.misafir)}</span>
-      <span class="bilgi">${[skorVar ? m.saat : '', m.salon, m.yayin, m.setler].filter(Boolean).map(kacis).join(' · ')}</span></div>`;
-  }
-  $('#ligTablo').innerHTML = html;
-}
-
-async function puanYukle(yenile) {
-  const lig = aktifLig.lig;
-  try {
-    const j = await ligVeri('puan', yenile, 'Puan durumu yükleniyor…');
-    if (!j) return;
-    $('#ligTablo').innerHTML = j.tablo.length ? `<table class="puan"><thead><tr><th>#</th><th class="t">Takım</th><th title="Oynadığı maç">O</th><th title="Galibiyet">G</th><th title="Mağlubiyet">M</th><th class="gz" title="Alınan set">A</th><th class="gz" title="Verilen set">V</th><th title="Puan">P</th></tr></thead><tbody>${
-      j.tablo.map(t => `<tr><td class="s">${kacis(t.sira)}</td><td class="t"><span class="tk">${t.logo ? `<img src="${kacis(t.logo)}" alt="" loading="lazy">` : '<span class="yok"></span>'}${kacis(t.takim)}</span></td><td>${kacis(t.o)}</td><td>${kacis(t.g)}</td><td>${kacis(t.m)}</td><td class="gz">${kacis(t.a)}</td><td class="gz">${kacis(t.v)}</td><td class="p">${kacis(t.p)}</td></tr>`).join('')
-    }</tbody></table>` : '<div class="msg">Bu lig için henüz puan tablosu yayınlanmadı.</div>';
-  } catch (e) {
-    if (!yenile || !$('#ligTablo table')) $('#ligTablo').innerHTML = `<div class="msg">Puan durumu şu an alınamadı. <a href="https://tvf.org.tr/lig/${lig}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">TVF'de Aç →</a></div>`;
-  }
-}
-
 function yonlendir() {
   // Eski TVF milli takım adresleri (#milli/...) artık kendi haberlerimizin bölümüne gider
   if (/^#milli\//.test(location.hash)) history.replaceState(null, '', '#bolum/milli');
   const m = location.hash.match(/^#lig\/([\w-]+)(?:\/([^/]+))?$/);
-  const lig = m && LIGLER.find(l => l[0] === m[1]);
+  // Eski paylaşılmış #lig/... bağlantıları ligin kendi sayfasına gider
+  if (m && LIGLER.some(l => l[0] === m[1])) return location.replace('/lig/' + m[1] + (m[2] ? '?grup=' + m[2] : ''));
   const mb = location.hash.match(/^#bolum\/(takimlar|altyapi|milli|spor|gundem)$/);
   const bolum = mb && mb[1];
-  clearInterval(ligZamanlayici);
   ddKapat();
   ['#pnl', '#dlg'].forEach(s => $(s).open && $(s).close());
-  document.querySelectorAll('.dd-menu a, .chips .chip').forEach(a => a.classList.toggle('aktif', a.getAttribute('href') === location.hash));
-  $('#ligView').hidden = !lig;
   $('#bolumView').hidden = !bolum;
   document.querySelectorAll('.nav > a').forEach(a => a.classList.toggle('aktif', a.getAttribute('href') === location.hash));
-  anaBolumler.forEach(s => s.hidden = !!(lig || bolum));
+  anaBolumler.forEach(s => s.hidden = !!bolum);
   anaDuzen();
   if (bolum) {
-    aktifLig = null;
     $('#bolumAd').textContent = BOLUM_ADI[bolum];
     document.title = BOLUM_ADI[bolum] + ' Haberleri | İzmir Voleybol Medya';
     scrollTo(0, 0);
     bolumCiz();
     return;
   }
-  if (!lig) {
-    aktifLig = null;
-    document.title = ilkBaslik;
-    if (location.hash.startsWith('#haber/')) return haberAdrestenAc();
-    const hedef = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-    if (hedef) hedef.scrollIntoView();
-    return;
-  }
-  aktifLig = { lig: lig[0], grup: m[2] ? decodeURIComponent(m[2]) : '' };
-  $('#ligAd').textContent = lig[1];
-  document.title = lig[1] + ' Puan Durumu | İzmir Voleybol Medya';
-  document.querySelectorAll('#ligChips .chip, .dd-menu a').forEach(a => a.classList.toggle('aktif', a.getAttribute('href') === '#lig/' + lig[0]));
-  scrollTo(0, 0);
-  haftaSec = null;
-  ligYukle(false);
-  ligHaberleriCiz();
-  ligZamanlayici = setInterval(() => { if (!document.hidden) ligYukle(true); }, 60000);
+  document.title = ilkBaslik;
+  if (location.hash.startsWith('#haber/')) return haberAdrestenAc();
+  const hedef = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (hedef) hedef.scrollIntoView();
 }
 const ilkBaslik = document.title;
 addEventListener('hashchange', yonlendir);

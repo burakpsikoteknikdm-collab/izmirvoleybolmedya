@@ -4,9 +4,27 @@
       "source": "/images/uploads/:ad",
       "destination": "https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/:ad",
       "permanent": true
+    },
+    {
+      "source": "/sablon/:yol*",
+      "destination": "/",
+      "permanent": true
     }
   ],
+  "functions": {
+    "api/site.js": {
+      "includeFiles": "sablon/**"
+    }
+  },
   "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/site"
+    },
+    {
+      "source": "/lig/:lig",
+      "destination": "/api/site?lig=:lig"
+    },
     {
       "source": "/veri/haberler.json",
       "destination": "/api/paylas?liste=1"

@@ -1,16 +1,12 @@
 // Haber sayfası: /haber/<ad> (vercel.json ile buraya yönlenir).
 // Google'ın dizine ekleyebilmesi için haber sunucuda tam sayfa olarak hazırlanır; WhatsApp, Facebook,
 // X gibi uygulamalar da önizleme için buradaki og: etiketlerini okur.
-const { SITE, LIG_ADI, GORSEL_DEPO, kacis, duzMetin, mutlakAdres, markdown, haberGetir, haberListesi, haberAdresi, fotolar, onbellekliListe } = require('./_haber');
+const { SITE, LIG_ADI, kucuk, yedek, kacis, duzMetin, mutlakAdres, markdown, haberGetir, haberListesi, haberAdresi, fotolar, onbellekliListe } = require('./_haber');
 const VARSAYILAN_GORSEL = SITE + '/editor/ikon-512.png';
 const LOGO = SITE + '/editor/ikon-512.png';
 
 const tarihYaz = d => { const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' }); };
 const saatYaz = d => { const x = new Date(d); return isNaN(x) ? '' : x.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' }); };
-// Haber fotoğrafları Supabase deposunda; Vercel görsel servisi küçültülmüş WebP verir, olmazsa asıl dosya
-const kucultulur = yol => String(yol || '').startsWith(GORSEL_DEPO) || String(yol || '').startsWith('/images/');
-const kucuk = (yol, w) => kucultulur(yol) ? `/_vercel/image?url=${encodeURIComponent(yol)}&w=${w}&q=75` : mutlakAdres(yol);
-const yedek = yol => kucultulur(yol) ? ` onerror="this.onerror=null;this.src='${kacis(yol)}'"` : '';
 const jsonLd = o => JSON.stringify(o).replace(/</g, '\\u003c');
 
 module.exports = async (req, res) => {
@@ -62,13 +58,19 @@ module.exports = async (req, res) => {
         <div class="g-nokta">${foto.map((_, i) => `<span${i ? '' : ' class="aktif"'}></span>`).join('')}</div>
       </div>`;
 
+  // Haberi yazan ve kaynaklar (editörde girilirse)
+  const metinAlani = v => typeof v === 'string' ? v.trim() : '';
+  const yazar = metinAlani(h.yazar), kaynak = metinAlani(h.kaynak), fotoKaynak = metinAlani(h.foto_kaynak);
+  const kaynakYaz = k => /^https?:\/\/\S+$/i.test(k) ? `<a href="${kacis(k)}" target="_blank" rel="noopener">${kacis(k.replace(/^https?:\/\/(www\.)?/i, '').split('/')[0])}</a>` : kacis(k);
+  const kaynakHtml = kaynak || fotoKaynak ? `<div class="kaynak">${[kaynak && 'Kaynak: ' + kaynakYaz(kaynak), fotoKaynak && 'Fotoğraf: ' + kaynakYaz(fotoKaynak)].filter(Boolean).join(' · ')}</div>` : '';
+
   const yapisalVeri = [{
     '@context': 'https://schema.org', '@type': 'NewsArticle',
     headline: baslik.slice(0, 110), description: ozet, image: foto.length ? foto.map(mutlakAdres) : [gorsel],
     datePublished: isoTarih || undefined, dateModified: isoTarih || undefined,
     mainEntityOfPage: { '@type': 'WebPage', '@id': adres },
     articleSection: lig || 'İzmir Voleybol', inLanguage: 'tr-TR',
-    author: { '@type': 'Organization', name: 'İzmir Voleybol Medya', url: SITE },
+    author: yazar ? { '@type': 'Person', name: yazar } : { '@type': 'Organization', name: 'İzmir Voleybol Medya', url: SITE },
     publisher: { '@type': 'NewsMediaOrganization', name: 'İzmir Voleybol Medya', url: SITE, logo: { '@type': 'ImageObject', url: LOGO } }
   }, {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -147,6 +149,7 @@ article{background:#fff;border:1px solid var(--line);border-radius:var(--r);padd
 .kat{display:inline-block;background:var(--gold);color:var(--ink);font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.04em;padding:3px 10px;border-radius:4px;text-transform:uppercase}
 article h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.08;margin:10px 0 8px;font-weight:800}
 .bilgi{color:var(--muted);font-size:.92rem}
+.kaynak{font-size:.92rem;color:var(--muted);border-left:3px solid var(--gold);padding-left:12px;margin:4px 0 16px}.kaynak a{color:var(--blue);text-decoration:underline}
 .kapak{width:100%;border-radius:10px;margin:18px 0 6px;display:block}
 .metin{font-size:1.07rem;margin-top:16px}
 .galeri{position:relative;margin:18px 0 6px;border-radius:10px;overflow:hidden;background:#0b1f4d}
@@ -199,7 +202,7 @@ footer .sosyal a:hover{text-decoration:underline}
     <a class="marka" href="/"><img src="/images/logo-256.webp" alt="İzmir Voleybol Medya logosu" width="48" height="48"><b>İZMİR VOLEYBOL <i>MEDYA</i></b></a>
     <nav aria-label="Ana menü">
       <a href="/#haberler">Haberler</a>
-      <a href="/#lig/sultanlar-ligi">Ligler</a>
+      <a href="/lig/sultanlar-ligi">Ligler</a>
       <a href="/#bolum/milli">Milli Takımlar</a>
       <a href="/#bolum/spor">Spor</a>
       <a href="/#bolum/gundem">Gündem</a>
@@ -209,14 +212,15 @@ footer .sosyal a:hover{text-decoration:underline}
   </div>
 </header>
 <main class="wrap">
-  <nav class="yerim" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/#haberler">Haberler</a>${lig ? ` › <a href="/#lig/${kacis(h.lig)}">${kacis(lig)}</a>` : ''}</nav>
+  <nav class="yerim" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/#haberler">Haberler</a>${lig ? ` › <a href="/lig/${kacis(h.lig)}">${kacis(lig)}</a>` : ''}</nav>
   <div class="duzen">
     <article>
-      ${lig ? `<a class="kat" href="/#lig/${kacis(h.lig)}">${kacis(lig)}</a>` : '<span class="kat">İzmir Voleybol</span>'}
+      ${lig ? `<a class="kat" href="/lig/${kacis(h.lig)}">${kacis(lig)}</a>` : '<span class="kat">İzmir Voleybol</span>'}
       <h1>${kacis(baslik)}</h1>
-      <div class="bilgi">${isoTarih ? `<time datetime="${isoTarih}">${tarihYaz(h.date)} · ${saatYaz(h.date)}</time> · ` : ''}İzmir Voleybol Medya</div>
+      <div class="bilgi">${isoTarih ? `<time datetime="${isoTarih}">${tarihYaz(h.date)} · ${saatYaz(h.date)}</time> · ` : ''}${yazar ? kacis(yazar) + ' · ' : ''}İzmir Voleybol Medya</div>
       ${fotoHtml}
       <div class="metin">${markdown(h.body)}</div>
+      ${kaynakHtml}
       <div id="etkilesim"></div>
       <div class="paylas">
         <span>Paylaş:</span>

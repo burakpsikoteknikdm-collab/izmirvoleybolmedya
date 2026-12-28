@@ -1,5 +1,5 @@
 // Site haritası: /sitemap.xml (vercel.json ile buraya yönlenir). Yeni haberler kendiliğinden eklenir.
-const { SITE, kacis, haberListesi, haberAdresi, onbellekliListe } = require('./_haber');
+const { LIG_ADI, SITE, kacis, haberListesi, haberAdresi, onbellekliListe } = require('./_haber');
 
 module.exports = async (req, res) => {
   let haberler = [];
@@ -16,6 +16,7 @@ module.exports = async (req, res) => {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${url(SITE + '/', son, '1.0', 'hourly')}
 ${['hakkimizda', 'kunye', 'kvkk', 'cerez-politikasi', 'kullanim-kosullari', 'iletisim'].map(a => url(SITE + '/' + a, '', a === 'hakkimizda' ? '0.5' : '0.3', 'monthly')).join('\n')}
+${Object.keys(LIG_ADI).map(l => url(SITE + '/lig/' + l, '', '0.7', 'daily')).join('\n')}
 ${haberler.map(h => url(haberAdresi(h.ad), tarih(h.date), '0.8', 'weekly')).join('\n')}
 </urlset>
 `);

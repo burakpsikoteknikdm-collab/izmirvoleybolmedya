@@ -140,6 +140,11 @@ async function onbellekliListe() {
   return (await r.json()).haberler;
 }
 
+// Haber fotoğrafları Supabase deposunda; Vercel görsel servisi küçültülmüş WebP verir, olmazsa asıl dosya
+const kucultulur = yol => String(yol || '').startsWith(GORSEL_DEPO) || String(yol || '').startsWith('/images/');
+const kucuk = (yol, w) => kucultulur(yol) ? `/_vercel/image?url=${encodeURIComponent(yol)}&w=${w}&q=75` : mutlakAdres(yol);
+const yedek = yol => kucultulur(yol) ? ` onerror="this.onerror=null;this.src='${kacis(yol)}'"` : '';
+
 const haberAdresi = ad => `${SITE}/haber/${encodeURIComponent(ad)}`;
 
-module.exports = { haberDosyalari, SITE, REPO, LIG_ADI, GORSEL_DEPO, gorselUrl, kacis, ayristir, fotolar, onbellekliListe, duzMetin, mutlakAdres, markdown, haberGetir, haberListesi, haberAdresi };
+module.exports = { kucuk, yedek, haberDosyalari, SITE, REPO, LIG_ADI, GORSEL_DEPO, gorselUrl, kacis, ayristir, fotolar, onbellekliListe, duzMetin, mutlakAdres, markdown, haberGetir, haberListesi, haberAdresi };

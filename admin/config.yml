@@ -45,6 +45,9 @@ collections:
           - { label: "İzmir Takımlarımız", value: "takimlar" }
           - { label: "İzmir Altyapı Takımlarımız", value: "altyapi" }
       - { label: "📌 Başa Tuttur", name: "sabit", widget: "boolean", default: false, required: false, hint: "İşaretlenirse haber manşette büyük olarak ve listede ilk sırada görünür. Hiçbir haber işaretli değilse en son haber öne çıkar." }
+      - { label: "Yazan", name: "yazar", widget: "string", required: false }
+      - { label: "Haber Kaynağı", name: "kaynak", widget: "string", required: false }
+      - { label: "Fotoğraf Kaynağı", name: "foto_kaynak", widget: "string", required: false }
       - { label: "Haber İçeriği", name: "body", widget: "markdown" }
 
   - name: "canli_yayin"
