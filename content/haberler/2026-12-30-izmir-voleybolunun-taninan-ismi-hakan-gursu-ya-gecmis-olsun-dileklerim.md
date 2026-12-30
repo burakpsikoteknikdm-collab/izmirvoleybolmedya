@@ -1,6 +1,7 @@
 ---
 title: "İzmir Voleybolunun Tanınan İsmi Hakan Gürsu’ya Geçmiş Olsun Dileklerimiz"
 date: 2026-12-30T11:33:00.000+03:00
+image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2026-12-30-izmir-voleybolunun-taninan-ismi-hakan-gursu-ya-gecmis-olsun-dileklerim-f8fd1a.jpg
 bolum: spor
 yazar: "Zafer Elli"
 kaynak: "Zafer Elli Hakan Gürsu"
