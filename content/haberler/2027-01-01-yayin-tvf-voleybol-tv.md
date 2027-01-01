@@ -1,5 +1,5 @@
 ---
-title: "Yayın: TVF Voleybol TV"
+title: "TVF Kadınlar 1. Ligi’nde İkinci Devre Başlıyor! İzmir Takımlarının Maç Programı Belli Oldu"
 date: 2027-01-01T17:04:00.000+03:00
 image: https://syugifngkyxwkfgklcrd.supabase.co/storage/v1/object/public/gorseller/2027-01-01-yayin-tvf-voleybol-tv-f664f7.jpg
 lig: kadinlar-1-ligi
